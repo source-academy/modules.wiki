@@ -435,8 +435,8 @@ Represents a library to be exposed to the student. Optional. Can have many.
 </IMPORT>
 ```
 
-## EXTERNAL (deprecated; use IMPORT instead)
-Represents an "external" library to be exposed to the student. Optional.
+## EXTERNAL 
+(deprecated; use IMPORT instead) Represents an "external" library to be exposed to the student. Optional.
 
 ### Attributes
 | attributes | details |
