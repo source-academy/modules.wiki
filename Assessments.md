@@ -401,7 +401,7 @@ Examples include `show` from the runes module, `draw_connected` from the curves 
 | interpreter | The source chapter to use.
 
 ### Children
-[IMPORT](#import), [EXTERNAL](#external, deprecated), [GLOBAL](#global)
+[IMPORT](#import), [EXTERNAL](#external) (deprecated), [GLOBAL](#global)
 
 ### Example
 ```xml
