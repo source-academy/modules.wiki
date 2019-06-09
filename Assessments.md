@@ -16,7 +16,7 @@ You may assume that each element must be unique (i.e. only one exists per parent
 - Client-side autograding will be in the form of PREPEND + STUDENT + PUBLIC
 - Server-side autograding will be in the form of PREPEND + STUDENT + POSTPEND + PUBLIC/PRIVATE
 - EXTERNAL in DEPLOYMENT and GRADERDEPLOYMENT
-- Added IMPORT in DEPLOYMENT and GRADERDEPLOYMENT (to be used in AY 20/21
+- Added IMPORT in DEPLOYMENT and GRADERDEPLOYMENT (to be used in AY 20/21)
 
 ## Contents
 - [TASK](#task)
