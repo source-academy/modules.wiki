@@ -15,8 +15,8 @@ You may assume that each element must be unique (i.e. only one exists per parent
 - Added PREPEND, POSTPEND, TESTCASES
 - Client-side autograding will be in the form of PREPEND + STUDENT + PUBLIC
 - Server-side autograding will be in the form of PREPEND + STUDENT + POSTPEND + PUBLIC/PRIVATE
-- Deprecated EXTERNAL in DEPLOYMENT and GRADERDEPLOYMENT, use IMPORT instead
-- Added IMPORT in DEPLOYMENT and GRADERDEPLOYMENT
+- EXTERNAL in DEPLOYMENT and GRADERDEPLOYMENT
+- Added IMPORT in DEPLOYMENT and GRADERDEPLOYMENT (to be used in AY 20/21
 
 ## Contents
 - [TASK](#task)
@@ -37,7 +37,7 @@ You may assume that each element must be unique (i.e. only one exists per parent
     - [DEPLOYMENT](#deployment) / [GRADERDEPLOYMENT](#graderdeployment)
         - [IMPORT](#import) 
           - [SYMBOL](#symbol)
-        - [EXTERNAL](#external) (deprecated)
+        - [EXTERNAL](#external)
           - [SYMBOL](#symbol)
         - [GLOBAL](#global)
             - [IDENTIFIER](#identifier)
@@ -362,7 +362,7 @@ The missionType attribute was previously used by source-academy2, but is unused 
 | interpreter | The source chapter to use.
 
 ### Children
-[IMPORT](#import), [EXTERNAL](#external) (deprecated), [GLOBAL](#global)
+[IMPORT](#import), [EXTERNAL](#external), [GLOBAL](#global)
 
 ### Example
 ```xml
@@ -401,7 +401,7 @@ Examples include `show` from the runes module, `draw_connected` from the curves 
 | interpreter | The source chapter to use.
 
 ### Children
-[IMPORT](#import), [EXTERNAL](#external) (deprecated), [GLOBAL](#global)
+[IMPORT](#import), [EXTERNAL](#external), [GLOBAL](#global)
 
 ### Example
 ```xml
@@ -417,7 +417,7 @@ Examples include `show` from the runes module, `draw_connected` from the curves 
 ```
 
 ## IMPORT
-Represents a library to be exposed to the student. Optional. Can have many.
+Represents a library to be exposed to the student. Optional. Can have many. The IMPORT mechanism is slated to replace the EXTERNAL mechanism in AY 20/21.
 
 ### Attributes
 | attributes | details |
@@ -436,7 +436,7 @@ Represents a library to be exposed to the student. Optional. Can have many.
 ```
 
 ## EXTERNAL 
-(deprecated; use IMPORT instead) Represents an "external" library to be exposed to the student. Optional.
+Represents an "external" library to be exposed to the student. Optional.
 
 ### Attributes
 | attributes | details |
@@ -455,7 +455,7 @@ Represents a library to be exposed to the student. Optional. Can have many.
 ```
 
 ## SYMBOL
-Represents an identifier from the [IMPORT](#import)ed module, or [EXTERNAL](#external) library (deprecated) or [GLOBAL](#global) variables to be exposed through the Source implementation. Put simply, this declares a variable in the source context that points to an identically named variable in the window namespace. Optional. Can have many.
+Represents an identifier from the [IMPORT](#import)ed module, or [EXTERNAL](#external) library or [GLOBAL](#global) variables to be exposed through the Source implementation. Put simply, this declares a variable in the source context that points to an identically named variable in the window namespace. Optional. Can have many.
 
 The identifier exposed by the source interpreter will take the same name as the identifier it points to in the IMPORTed module. For example, the function `show` in Source will execute the function `show` in the specified IMPORTed module.
 
