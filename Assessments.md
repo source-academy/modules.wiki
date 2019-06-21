@@ -417,7 +417,7 @@ Examples include `show` from the runes module, `draw_connected` from the curves 
 ```
 
 ## IMPORT
-Represents a library to be exposed to the student. Optional. Can have many. The IMPORT mechanism is slated to replace the EXTERNAL mechanism in AY 20/21.
+Represents a module to be exposed to the student. Optional. Can have many. The IMPORT mechanism is slated to replace the EXTERNAL mechanism in AY 20/21.
 
 ### Attributes
 | attributes | details |
