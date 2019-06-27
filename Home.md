@@ -4,4 +4,4 @@ _Assessments_ are XML files that specify student homework: missions, paths, ques
 
 # Documents
 
-## [[Documentation of XML format for assessments|Assessments]]
+## [[Assessments XML format|Assessments]]
