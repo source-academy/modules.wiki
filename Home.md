@@ -14,7 +14,9 @@ We specify that private assessment repos contain folders (such as `my_missions` 
 
 # Story XML files
 
-We specify that a separate private repo is dedicated to hosting Story XML files for student engagement in the Source Academy game. Like for Assessment XML files, the cadet backend checks the private story repository regularly (e.g. hourly) and picks up any new ones.
+We specify that another private repo is dedicated to hosting Story XML files for student engagement in the Source Academy game. Like for Assessment XML files, the cadet backend checks the private story repository regularly (e.g. hourly) and picks up any new ones.
+
+Like assessment repos, the story repo contains folders (such as `xml` or `stories_of_act_2`), and each of these folders contain Story XML files. The file names and folder names are ignored. What matters is the content of the files regarding mission `id` and `type`, and not the file names. 
 
 Assessments can refer to stories in the XML, using the optional attribute `story` in the element `TASK`. There is only one such element in each assessment XML. Example from mission-M2A.xml:
 ```
