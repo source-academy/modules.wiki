@@ -57,6 +57,7 @@ Represents an assessment. **Required**.
 | startdate | The date and time to release this assessment. Must be ISO 8601 compliant; must include date, time, and time offset.
 | title | The title of this assessment.
 | story | The story XML to load. Must correspond to the filename of a story XML file, e.g. "mission-2", "sidequest-2.1". Optional.|
+| access | Access control for the assessment. Can eitherbe set to "public" or "private". Defaults to "public".
 
 With AY2018/19, there is a change in the way that assessments are named and ordered. E.g. from "mission-2", "mission-19", "sidequest-10.3" to "M2A", "Q10A". This change is reflected in the number attribute.
 
@@ -65,11 +66,12 @@ The story XML to load in the game used to refer to this number attribute However
 This is not necessarily a bad change, since a module staff may now explicitly refer to a story XML file to be loaded for the assessment, rather than have it be implicitly inferred from the number attribute. Additionally, module staff writing story XML files will now have greater flexibility in how to name their files.
 
 ### Children
-[READING](#reading), [WEBSUMMARY](#websummary), [TEXT](#text), [PROBLEMS](#problems), [DEPLOYMENT](#deployment), [GRADERDEPLOYMENT](#graderdeployment)
+[READING](#reading), [WEBSUMMARY](#websummary), [TEXT](#text), [PROBLEMS](#problems), [DEPLOYMENT](#deployment), [GRADERDEPLOYMENT](#graderdeployment), [PASSWORD](#password)
 
 Example
 ```xml
 <TASK
+  access="public"
   coverimage="http://via.placeholder.com/350x150"
   duedate="2018-08-24T23:59+08"
   kind="mission"
@@ -80,6 +82,16 @@ Example
 >
   ...
 </TASK>
+```
+## PASSWORD
+Only appiles to "private" assessments. Please choose a strong a complex password. If no password is given, an empty string (`""`) will be used.
+
+### Value
+A String that represents the assessment password.
+
+### Example
+```xml
+<PASSWORD>MySuperSecretPassword1!23%$#@%</PASSWORD>
 ```
 ## READING
 Represents a recommended reading from the textbook. Optional.
