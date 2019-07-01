@@ -20,6 +20,7 @@ You may assume that each element must be unique (i.e. only one exists per parent
 
 ## Contents
 - [TASK](#task)
+    - [PASSWORD](#password)
     - [READING](#reading)
     - [WEBSUMMARY](#websummary)
     - [TEXT](#text)
