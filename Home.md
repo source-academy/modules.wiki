@@ -20,7 +20,7 @@ Like assessment repos, the story repo contains folders (such as `xml` or `storie
 
 Assessments can refer to stories in the XML, using the optional attribute `story` in the element `TASK`. There is only one such element in each assessment XML. Example from mission-M2A.xml:
 ```
-<TASK kind="mission" coverimage="https://i.imgur.com/amJe5Bb.png" story="mission-2" number="M2A" startdate="2019-01-16T00:00+08" duedate="2019-01-25T23:59+08" title="Rune Trials">
+<TASK access="public" kind="mission" coverimage="https://i.imgur.com/amJe5Bb.png" story="mission-2" number="M2A" startdate="2019-01-16T00:00+08" duedate="2019-01-25T23:59+08" title="Rune Trials">
 ```
 The story attribute in the `TASK` element of assessment XML files refers to the ID of the story. The ID of the story is specified in the story XML files using the attribute `id` in the STORY element. There is only one such element in each story XML. Example from mission-2.story.xml: 
 ```
