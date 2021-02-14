@@ -1,29 +1,14 @@
-The latest modules system follows the following structure:
+The latest modules system follows the following basic structure:
 ```
 (_params) => {
   return {
-    // For functions that source academy cadets will be interacting with in the IDE.
-    functions: {
-      function1: () => [],
-      function2: (arg1, arg2) => [...arg1, ...arg2],
-    },
-    // For generating the side content tabs on cadet-frontend.
-    sideContents: [
+    functions: { ... },  // For functions that source academy cadets will be interacting with in the IDE.
+    sideContents: [ // For generating the side content tabs on cadet-frontend.
       {
-        // Renders component if function returns true
-        toSpawn: (context) => true,
-        // Module component that will be rendered in the tab
-        body: (React) => (props) => {
-          return (
-            <div>
-              <h1>Hello World!</h1>
-            </div>
-          );
-        },
-        // Tooltip string
-        label: "Test Component",
-        // Icon for side content tab (uses BlueprintJS icon mame)
-        iconName: "mugshot",
+        toSpawn: (context) => true,  // Renders component if function returns true
+        body: (React) => (props) => { ... }  // Module component that will be rendered in the tab
+        label: "Test Component",  // Tooltip string
+        iconName: "mugshot",  // Icon for side content tab (uses BlueprintJS icon mame)
       },
     ],
   };
