@@ -8,4 +8,7 @@ The Dynamic Module System aims to decouple modules from js-slang and cadet-front
 
 The Dynamic Module System renders the relevant side content tabs when needed and allows future students to easily contribute to the modules repository easily without having to touch source academy’s js-slang or cadet-frontend repository.
 
-
+## Terminologies
+**Module**&nbsp; &nbsp; &nbsp; A set of one bundle (of the same name) and multiple optional tabs.  
+**Bundle**&nbsp; &nbsp; &nbsp; &nbsp;The suite of functions that are provided by the module.  
+**Tab**&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;A user interface used by the module. (Optional)
