@@ -1,7 +1,7 @@
 ## Source Module System
 Welcome to the Source Module System wiki homepage!  
 
-Refer to the side tab for more information regarding the module system.
+Refer to the side bar for more information regarding the module system.
 
 ## Introduction
 The Dynamic Module System aims to decouple modules from js-slang and cadet-frontend, enhancing module flexibility, as well as to create opportunities for modules to create user interfaces (the side content tabs) to interact with the development environment (Source Academy). 
