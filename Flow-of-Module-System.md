@@ -3,7 +3,7 @@ This subsection explains the current implementation of the flexible modules syst
 ![image](https://user-images.githubusercontent.com/50147457/111069628-e994ae80-8508-11eb-92a8-46d672ab3c3e.png)
 > Figure 1 shows the flow of the source modules system in the js-slang library.  
 
-Js-slang is the library used to evaluate Source code. The code begins in the editor on the Source Academy frontend in a workspace (eg. playground). When the cadet runs the Source program, the code is evaluated by a Js-slang exposed function runInContext() which parses the code into an [Abstract Syntax Tree (AST)](https://en.wikipedia.org/wiki/Abstract_syntax_tree) (AST). 
+Js-slang is the library used to evaluate Source code. The code begins in the editor on the Source Academy frontend in a workspace (eg. playground). When the cadet runs the Source program, the code is evaluated by a Js-slang exposed function runInContext() which parses the code into an [Abstract Syntax Tree (AST)](https://en.wikipedia.org/wiki/Abstract_syntax_tree).
 
 After the code is successfully checked for syntax errors and parsed, the `import nodes` are retrieved from the AST. These `import nodes` will then be combined together to form the list of modules required by Js-slang to load the imported modules’ required tabs. 
 
