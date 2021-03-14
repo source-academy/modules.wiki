@@ -5,11 +5,8 @@ Below is a brief walkthrough of how to create a sample module called ‘test’,
 2. Run `yarn module:add` and choose the following options:
 
 ```
-> Create Module with Side Content Tab 
-> What is the name of the bundle? (eg. binary_tree) · test
-> Output path: · ./src/bundles/test/index.ts
-> What is the name of the tab? (eg. binary_tree) · test
-> Output path: · ./src/tabs/test/index.ts
+$ What is the name of your new module? (eg. binary_tree)
+$ new_module
 ```
 
 3. Edit `src/bundles/test/index.ts`
