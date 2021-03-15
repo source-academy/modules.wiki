@@ -6,7 +6,7 @@ Below is a brief walkthrough of how to create a sample module called ‘test’,
 
 ```
 $ What is the name of your new module? (eg. binary_tree)
-$ new_module
+$ test
 ```
 
 3. Edit `src/bundles/test/index.ts`
@@ -24,7 +24,7 @@ export default function (_params: __Params) {
   };
 }  
 ```
-4. Edit `src/tabs/test/index.ts`
+4. Create `src/tabs/Test/index.ts`
 ```typescript
 import React from 'react';
 
@@ -44,19 +44,16 @@ export default {
   iconName: 'build', 
 };
 ```
-5. Update the `modules.json` file in the root folder to include the new test module
+5. Upate the `modules.json` file in the root folder to include the new test module's tab
 ```typescript
 { 
-  modules: [
-    ...
-    {
-      name: "test",
-      bundle: "test",
-      tabs: [
-        "test"
-      ]
-    },
-  ]
+  ...
+  test: {
+    tabs: [
+      "Test"
+    ]
+  },
+  ...
 }
 ```
 6. Follow the steps [here ](https://github.com/source-academy/modules#serving-the-modules-javascript-files)to serve the module files
