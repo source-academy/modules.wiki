@@ -24,7 +24,7 @@ export default function (_params: __Params) {
   };
 }  
 ```
-4. Create `src/tabs/Test/index.ts`
+4. Create `src/tabs/Test/index.tsx`
 ```typescript
 import React from 'react';
 
