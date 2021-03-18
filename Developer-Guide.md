@@ -14,7 +14,7 @@ $ test
 import __Params from '../../typings/__Params';
 
 function test() {
-  return “test”;
+  return "test";
 }
 
 // exported functions
