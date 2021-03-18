@@ -59,6 +59,12 @@ export default {
 6. Follow the steps [here ](https://github.com/source-academy/modules#serving-the-modules-javascript-files)to serve the module files
 
 7. Ensure your cadet frontend is running and has been set up following the instructions [here](https://github.com/source-academy/modules#using-with-cadet-frontend)
+An example of the env file for the cadet-frontend has been provided below:
+```
+REACT_APP_USE_BACKEND=FALSE
+REACT_APP_PLAYGROUND_ONLY=TRUE
+REACT_APP_MODULE_BACKEND_URL=http://localhost:8022
+```
 
 8. Navigate to the playground and input the following code into the IDE
 ```typescript
