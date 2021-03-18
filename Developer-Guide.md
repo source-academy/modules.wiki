@@ -60,7 +60,7 @@ export default {
 
 7. Ensure your cadet frontend is running and has been set up following the instructions [here](https://github.com/source-academy/modules#using-with-cadet-frontend)  
 
-An example of the env file for the cadet-frontend has been provided below:
+An example of the `.env` file for the cadet-frontend has been provided below:
 ```
 REACT_APP_USE_BACKEND=FALSE
 REACT_APP_PLAYGROUND_ONLY=TRUE
