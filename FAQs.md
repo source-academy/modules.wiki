@@ -1,14 +1,14 @@
 # Frequently Asked Questions
 
-* Set Up and Configuration
-  * How do we use our own local version of the js-slang interpreter with the modules?
-  * Is it possible to be using modules served from more than one location simultaneously?
-* Language Specifications
-  * Can a user on Source Academy import more than one module at once?
-* Tabs
-  * Why is my Tab not spawning on Source Academy?
-* Interaction with `js-slang`
-  * How can we switch to the Source interpreter rather than the Source transpiler?
+* [Set Up and Configuration](https://github.com/source-academy/modules/wiki/FAQs#set-up-and-configuration)
+  * [How do we use our own local version of the js-slang interpreter with the modules?](https://github.com/source-academy/modules/wiki/FAQs#how-do-we-use-our-own-local-version-of-the-js-slang-interpreter-with-the-modules)
+  * [Is it possible to be using modules served from more than one location simultaneously?](https://github.com/source-academy/modules/wiki/FAQs#is-it-possible-to-be-using-modules-served-from-more-than-one-location-simultaneously)
+* [Language Specifications](https://github.com/source-academy/modules/wiki/FAQs#language-specifications)
+  * [Can a user on Source Academy import more than one module at once?](https://github.com/source-academy/modules/wiki/FAQs#can-a-user-on-source-academy-import-more-than-one-module-at-once)
+* [Tabs](https://github.com/source-academy/modules/wiki/FAQs#tabs)
+  * [Why is my Tab not spawning on Source Academy?](https://github.com/source-academy/modules/wiki/FAQs#why-is-my-tab-not-spawning-on-source-academy)
+* [Interaction with `js-slang`](https://github.com/source-academy/modules/wiki/FAQs#interaction-with-js-slang)
+  * [How can we switch to the Source interpreter rather than the Source transpiler?](https://github.com/source-academy/modules/wiki/FAQs#how-can-we-switch-to-the-source-interpreter-rather-than-the-source-transpiler)
 
 ---
 
