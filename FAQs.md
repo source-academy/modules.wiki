@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 
 * [Infrastructure](https://github.com/source-academy/modules/wiki/FAQs#infrastructure)
+  * [Could you explain more on the infrastructure of the modules system? Especially regarding how the bundle and tabs communicate.](https://github.com/source-academy/modules/wiki/FAQs#could-you-explain-more-on-the-infrastructure-of-the-modules-system-especially-regarding-how-the-bundle-and-tabs-communicate)
 * [Set Up and Configuration](https://github.com/source-academy/modules/wiki/FAQs#set-up-and-configuration)
   * [How do we use our own local version of the js-slang interpreter with the modules?](https://github.com/source-academy/modules/wiki/FAQs#how-do-we-use-our-own-local-version-of-the-js-slang-interpreter-with-the-modules)
   * [Is it possible to be using modules served from more than one location simultaneously?](https://github.com/source-academy/modules/wiki/FAQs#is-it-possible-to-be-using-modules-served-from-more-than-one-location-simultaneously)
