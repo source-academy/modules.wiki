@@ -37,7 +37,6 @@ import { BinaryTree } from './types';
  * ```
  * @return An empty binary tree
  */
-
 export function make_empty_tree(): BinaryTree {
   return null;
 }
