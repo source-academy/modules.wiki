@@ -8,10 +8,10 @@ The `pix_n_flix` library allows Source programmers to process still images and v
 
 ## Definitions
 
-| Type     | Description                                                                              |
-| -------- | ---------------------------------------------------------------------------------------- |
-| `Pixel`  | A array of length 4 that contains rgba values from 0 to 255.                             |
-| `Image`  | Two-dimensional array of `Pixel`.                                                        |
-| `Filter` | A function that takes in the source `Image` and destination `Image` and returns nothing. |
+| Object   | Description                                                                  |
+| -------- | ---------------------------------------------------------------------------- |
+| `Pixel`  | `Uint8Array`<br>A array of length 4 that contains rgba values from 0 to 255. |
+| `Image`  | `Uint8Array[][]`<br>Two-dimensional array of `Pixel`.                        |
+| `Filter` | `(source: Uint8Array[][], destination: Uint8Array[][]) => void`<br>A function that takes in the source `Image` and destination `Image` and returns nothing. |
 
 # Implementation
