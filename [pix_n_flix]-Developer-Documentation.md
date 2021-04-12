@@ -1,0 +1,1 @@
+This page explains the current implementation of the `pix_n_flix` module.
