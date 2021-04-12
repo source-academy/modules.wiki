@@ -1,1 +1,1 @@
-This page explains the current implementation of the `pix_n_flix` module.
+This page explains the current implementation of the `pix_n_flix` module. API documentation for `pix_n_flix` can be found [here](https://source-academy.github.io/modules/documentation).
