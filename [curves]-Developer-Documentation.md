@@ -1,3 +1,5 @@
+![Source Academy Curves Module](https://imgur.com/WGNLXae)
+
 # Introduction
 The `curves` module allow user to create, transform and render curves of various shapes and colours onto a `canvas` element. This `canvas` spawns in a dedicated tab when the program is run.
 
