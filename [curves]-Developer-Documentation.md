@@ -12,6 +12,8 @@ Refer to the module's [documentation](https://source-academy.github.io/modules/d
 - While going through the tutorial, you may come across a few matrix manipulation and constructor functions, such as `mat4.create()` and `rotate`. All these functions come from package called **glMatrix**, one of the most important dependencies in dealing with WebGL.
 - If there is an interest in doing fancier and cooler things for 3D graphics (e.g. surface rendering, orbit control, lighting, shadow casting etc.), the recommended way forward is to study **ThreeJS**. Since Source Academy is built on react, **React Three Fiber** is also a relevant package to look into.
 
-# User Interface
-## Canvas Spawning Mechanism
-## 
+# Curves in Modules Repository
+## Library
+## Tabs Component
+### Canvas Spawning Mechanism
+### User Interface
