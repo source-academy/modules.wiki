@@ -20,7 +20,7 @@ Refer to the module's [documentation](https://source-academy.github.io/modules/d
 ### Tab Spawning Mechanism
 The canvas tab spawns when all the following conditions are fulfilled:
 1. `curves` module is imported.
-2. The last statement must be a valid render function (e.g. `draw_connected(100)(t => make_point(t, t))`).
+2. The last statement must be a valid render statement (e.g. `draw_connected(100)(t => make_point(t, t));`).
 3. The entire program finishes running successfully.
 
 After the canvas tab is spawned, the tab de-spawns if the last statement is not longer a valid render function, but the program still runs successfully.
