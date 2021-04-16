@@ -14,6 +14,23 @@ Refer to the module's [documentation](https://source-academy.github.io/modules/d
 
 # Curves in Modules Repository
 ## Library
+
 ## Tabs Component
-### Canvas Spawning Mechanism
+
+### Tab Spawning Mechanism
+The canvas tab spawns when all the following conditions are fulfilled:
+1. `curves` module is imported.
+2. The last statement must be a valid render function (e.g. `draw_connected(100)(t => make_point(t, t))`).
+3. The entire program finishes running successfully.
+
+After the canvas tab is spawned, the tab de-spawns if the last statement is not longer a valid render function, but the program still runs successfully.
+
 ### User Interface
+The user interface consists of the following:
+1. A html5 canvas element that displays the rendered curves.
+2. A slider that controls the rotation of the rendered curves.
+3. A play button that resumes the automated animation of the rotation.
+
+The slider's value ranges from `0` to `2*PI` inclusively. At the first instance when the program is run, 3D rendered curves are set to auto-rotate by themselves. The slider's value also updates according to the current curve's rotation. The animation stops when the user interacts with the slider and manually changes its value. To resume auto-rotation, click the play button. Spam clicking the play button should take no effect.
+
+The slider and the button will be disabled in cases where curves are rendered in 2D.
