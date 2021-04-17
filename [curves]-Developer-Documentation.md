@@ -3,6 +3,39 @@
 # Introduction
 The `curves` module allow user to create, transform and render curves of various shapes and colours onto a `canvas` element. This `canvas` spawns in a dedicated tab when the program is run.
 
+<table>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <ul>
+          <li><a href="#documentation">Documentation</a></li>
+          <li><a href="#pre-requisites">Pre-requisites</a></li>
+        </ul>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><a href="#repository">Repository</a></li>
+        <ul>
+          <li><a href="#library">Library</a></li>
+          <ul>
+            <li><a href="#documentation-style">Documentation Style</a></li>
+          </ul>
+        </ul>
+        <ul>
+          <li><a href="#tab-component">Tab Component</a></li>
+          <ul>
+            <li><a href="#spawning-mechanism">Spawning Mechanism</a></li>
+            <li><a href="#user-interface">User Interface</a></li>
+            <li><a href="#propstate-handling">Prop/State Handling</a></li>
+          </ul>
+        </ul>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## Documentation
 Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curves.html) for more information on each exposed function's specifications.
 
