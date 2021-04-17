@@ -23,7 +23,7 @@ All functions (private and exposed) are stored within `src/bundles/curves`. The 
 ### Documentation Style
 - All tsdoc description should start with capital letters and end with a full stop
 - Include `@param` and `@return` if any. Provide the corresponding description but do not end with a full-stop.
-- It is recommended to include `@examples` for exposed functions. Use code blocks to write the examples.
+- It is recommended to include `@example` for exposed functions. Use code blocks to write the examples.
 
 Guidelines are subjected to changes, update the above accordingly and ensure they are followed.
 
