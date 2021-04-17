@@ -21,14 +21,15 @@ All functions (private and exposed) are stored within `src/bundles/curves`. The 
 4. `types.ts` - Contains all declarations for types used in other files in the folder. Avoid using `any` for type parameters, or a general types for enumerable types (e.g. using `space : string` when `space : '2D' | '3D'`). Consider enum types for enumerable types containing more than 3 constants. It is recommended to provide tsdoc for declared types in this file.
 
 ### Documentation Style
-- All tsdoc description should start with capital letters and end with a full stop
+- All tsdoc description should start with capital letters and end with a full stop.
 - Include `@param` and `@return` if any. Provide the corresponding description but do not end with a full-stop.
 - It is recommended to include `@example` for exposed functions. Use code blocks to write the examples.
+- Avoid going pass 80 character mark for each line. This is to facilitate split screen editing.
 
 Guidelines are subjected to changes, update the above accordingly and ensure they are followed.
 
 ## Tab Component
-The repository currently contains only the `index.ts` files. Feel free to add any files if there is a need to add more complex sub-components to the tab.
+The repository currently contains only the `index.ts` file. Feel free to add any files if there is a need to add more complex sub-components to the tab.
 
 ### Spawning Mechanism
 The canvas tab spawns when all the following conditions are fulfilled:
@@ -36,7 +37,7 @@ The canvas tab spawns when all the following conditions are fulfilled:
 2. The last statement must be a valid render statement (e.g. `draw_connected(100)(t => make_point(t, t));`).
 3. The entire program finishes running successfully.
 
-After the canvas tab is spawned, the tab de-spawns if the last statement is not longer a valid render statement but the program still runs successfully.
+After the canvas tab is spawned, the tab de-spawns if the last statement is not longer a valid render statement but the program still runs successfully. Refer to `toSpawn()` function in default export for more information.
 
 ### User Interface
 The user interface consists of the following:
