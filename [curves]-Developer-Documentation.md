@@ -1,9 +1,7 @@
 ![Source Academy Curves Module](https://i.imgur.com/WGNLXae.png?1)
 
 # Introduction
-The `curves` module allow user to create, transform and render curves of various shapes and colours onto a `canvas` element. This `canvas` spawns in a dedicated tab when the program is r
-***
-un.
+The `curves` module allow user to create, transform and render curves of various shapes and colours onto a `canvas` element. This `canvas` spawns in a dedicated tab when the program is run.
 
 ## Documentation
 Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curves.html) for more information on each exposed function's specifications.
@@ -52,13 +50,6 @@ The slider's value ranges from `0` to `2*PI` inclusively. At the first instance 
 The slider and the button will be disabled in cases where curves are rendered in 2D.
 
 ### Prop/State Handling
-Understanding the use of slider and button requires some basic knowledge on [Blueprint](https://blueprintjs.com/docs/). Provide event handlers for these component as separate private functions if they are too complex, such as performing other executions other than modifying the state. Note that `setState` is executed asynch
-***
-ronously. Provide statements, which you want to exec
-***
-ute only after the state is updated, as a callback function passed as an argument (e.g. `setState((prevState) => ({...}), () => {callback();})`). If there are common statements to be evaluated/executed after any update on the state, consider putting them under `componentDidUpdate()`.
+Understanding the use of slider and button requires some basic knowledge on [Blueprint](https://blueprintjs.com/docs/). Provide event handlers for these component as separate private functions if they are too complex, such as performing other executions other than modifying the state. Note that `setState` is executed asynchronously. Provide statements, which you want to execute only after the state is updated, as a callback function passed as an argument (e.g. `setState((prevState) => ({...}), () => {callback();})`). If there are common statements to be evaluated/executed after any update on the state, consider putting them under `componentDidUpdate()`.
 
 Part of the tradeoffs of allowing the user to control the rotation of rendered curves is that the react tab component must have a way to retrieve information about the curve, and have the liberty to re-render it whenever needed by state changes. This has been done through calling `.result.value` on the context given through props. This effectively restricts the user to write the render statement as the last statement of the program as mentioned in [Spawning Mechanism](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation#spawning-mechanism).
-***
-
-***
