@@ -12,7 +12,7 @@ Refer to the module's [documentation](https://source-academy.github.io/modules/d
 - While going through the tutorial, you may come across a few matrix manipulation and constructor functions, such as `mat4.create()` and `rotate`. All these functions come from package called **glMatrix**, one of the most important dependencies in dealing with WebGL. More info can be found [here](https://glmatrix.net/).
 - If there is an interest in doing fancier and cooler things for 3D graphics (e.g. surface rendering, orbit control, lighting, shadow casting etc.), the recommended way forward is to study **ThreeJS**. Since Source Academy is built on react, **React Three Fiber** is also a relevant package to look into.
 
-# Curves in Modules Repository
+# Repository
 ## Library
 All functions (private and exposed) are stored within `src/bundles/curves`. The folder contains the following files:
 1. `curves_webgl.ts` - Contains any utility function used in regards to handling WebGL contexts, but not exposed to the user. Create new files if there is a need to handle usage of other graphic libraries in the future (e.g. `polyhedra_threejs.ts`). It is recommended to document all functions within the file.
