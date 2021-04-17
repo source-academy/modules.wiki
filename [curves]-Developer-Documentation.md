@@ -14,9 +14,20 @@ Refer to the module's [documentation](https://source-academy.github.io/modules/d
 
 # Curves in Modules Repository
 ## Library
+All functions (private and exposed) are stored within `src/bundles/curves`. The folder contains the following files:
+1. `curves_webgl.ts` - Contains any utility function used in regards to handling WebGL contexts, but not exposed to the user. Create new files if there is a need to handle usage of other graphic libraries in the future (e.g. `polyhedra_threejs.ts`). It is recommended to document all functions within the file.
+2. `function.ts` - Contains only the implementation and documentation of all exposed functions of the module. Provide credits for contributing any functions into the library in the file tsdoc using `@author` tag. Every exposed function must be documented.
+3. `index.ts` - The only use of index.ts is to export functions meant to be exposed to the user. It should not contain any function or constant declarations other than the default export as of now.
+4. `types.ts` - Contains all declarations for types used in other files in the folder. Avoid using `any` for type parameters, or a general types for enumerable types (e.g. using `space : string` whether `space : '2D' | '3D'`). Consider enum types for enumerable types containing more than 3 constants. It is recommended to provide tsdoc for declared types in this file.
+
+### Documentation Style
+- All tsdoc description should start with capital letters and end with a full stop
+- Include `@param` and `@return` if any. Provide the corresponding description but do not end with a full-stop.
+- It is recommended to include `@examples` for exposed functions. Use code blocks to write the examples.
+
+Guidelines are subjected to changes, update the above accordingly and ensure they are followed.
 
 ## Tab Component
-
 ### Spawning Mechanism
 The canvas tab spawns when all the following conditions are fulfilled:
 1. `curves` module is imported.
