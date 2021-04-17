@@ -28,6 +28,8 @@ All functions (private and exposed) are stored within `src/bundles/curves`. The 
 Guidelines are subjected to changes, update the above accordingly and ensure they are followed.
 
 ## Tab Component
+The repository currently contains only the `index.ts` files. Feel free to add any files if there is a need to add more complex sub-components to the tab.
+
 ### Spawning Mechanism
 The canvas tab spawns when all the following conditions are fulfilled:
 1. `curves` module is imported.
@@ -45,3 +47,8 @@ The user interface consists of the following:
 The slider's value ranges from `0` to `2*PI` inclusively. At the first instance when the program is run, 3D rendered curves are set to auto-rotate by themselves. The slider's value also updates according to the current curve's rotation. The animation stops when the user interacts with the slider and manually changes its value. To resume auto-rotation, click the play button. Spam clicking the play button should take no effect.
 
 The slider and the button will be disabled in cases where curves are rendered in 2D.
+
+### Prop/State Handling
+Part of the tradeoffs of allowing the user to control the rotation of rendered curves is that the react tab component must have a way to retrieving information about the curve, and have the liberty to re-render it whenever needed on state changes. This has been done through calling `.result.value` on the context given through props. This effectively restricts the user to write the render statement as the last statement of the program as mentioned in [Spawning Mechanism]().
+
+Note that `setState` is executed asynchronously. Provide statements, which you want to only execute after the state is updated, as a callback function passed as an argument (e.g. `setState((prevState) => ({...}), () => {callback();})`).
