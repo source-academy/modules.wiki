@@ -39,7 +39,7 @@ The `curves` module allow user to create, transform and render curves of various
 
 ## Gallery
 <p align="center">
-  <a href="https://imgur.com/fEVcD1Y"><img src="https://i.imgur.com/hZjUcN8.gif" /></a>
+  <a href="https://imgur.com/eC1YZD0"><img width="274" src="https://i.imgur.com/eC1YZD0.gif" /></a>
 </p>
 
 ## Documentation
