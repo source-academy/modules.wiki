@@ -40,6 +40,8 @@ The `curves` module allow user to create, transform and render curves of various
   <a href="https://share.sourceacademy.nus.edu.sg/i9o4d"><img width="274" src="https://i.imgur.com/wdCQwgR.gif" title="Heart"/></a>
 </p>
 
+Click the images for the sample code.
+
 ## Documentation
 Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curves.html) for more information on each exposed function's specifications.
 
