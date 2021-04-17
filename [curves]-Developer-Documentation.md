@@ -9,6 +9,7 @@ The `curves` module allow user to create, transform and render curves of various
       <ul>
         <li><a href="#introduction">Introduction</a></li>
         <ul>
+          <li><a href="#gallery">Gallery</a></li>
           <li><a href="#documentation">Documentation</a></li>
           <li><a href="#pre-requisites">Pre-requisites</a></li>
         </ul>
@@ -35,6 +36,11 @@ The `curves` module allow user to create, transform and render curves of various
     </td>
   </tr>
 </table>
+
+## Gallery
+<p align="center">
+  <a href="https://imgur.com/fEVcD1Y"><img src="https://i.imgur.com/fEVcD1Y.mp4" /></a>
+</p>
 
 ## Documentation
 Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curves.html) for more information on each exposed function's specifications.
