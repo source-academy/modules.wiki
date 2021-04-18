@@ -30,9 +30,9 @@ Previously, there is almost no information passed by frontend to the Source Modu
  ---> = data flow
  ---+ = child component (no data flow)               
                                     
-program ---> sagas ---> front-end ---+ module front end
+program ---> sagas ---> front-end ---+ source module tab
 ```
-In the event that the module tab require additional information, they have to invent a way to collect the information and pass it to their corresponding module tab. This introduces many 'inventive' ways throughout the code base for their data collection. 
+In the event that the source module tab requires additional information, they have to invent a way to collect the information and pass it to their corresponding module tab. This introduces many 'inventive' ways throughout the code base for their data collection. 
 ```
  ---> = data flow
  ---+ = child component (no data flow)
@@ -40,21 +40,20 @@ In the event that the module tab require additional information, they have to in
                       _______________________
                      |                       |  'inventive' collection of data from sagas
                      |                       v               
-program ---> sagas ---> front-end ---+ module front end
+program ---> sagas ---> front-end ---+ source module tab
 ```
 
-As such, the solution is to introduce a formalised pipeline such that module tabs are able to easily access their required information. The front-end now saves the required data and save it into the store, where module tabs can easily access the required information. This eliminate the need for other 'inventive' ways to be deployed and clutter the code base.
+As such, the solution is to introduce a formalised pipeline such that module tabs are able to easily access their required information. The front-end now saves the required data and save it into the store, where module tabs can easily access the required information. This eliminates the need for other 'inventive' ways to be deployed and clutter the code base.
 
 ```
  ---> = data flow
  ---+ = child component (no data flow)
 
-                            ------> store     
-                            |         |               
-program ---> sagas ---> front-end     | fetch required data from store, just like any React Component
-                            |         v
-                            ---+ module front end
+                            ------> redux store     
+                            |            |               
+program ---> sagas ---> front-end        | debuggerContext passed as react component props
+                            |            v
+                            ---+ source module tab
 ```
-
 
 Read more about `cadet-frontend` the frontend of Source Academy [here](https://github.com/source-academy/cadet-frontend/wiki).
