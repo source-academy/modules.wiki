@@ -1,11 +1,15 @@
 The following group of pages will document about the implementation of the current Source Modules system.
 
-
 **Table of Contents**
 
 * [**Introduction**](https://github.com/source-academy/modules/wiki/System-Implementation#introduction)
   * [Source Implementations `js-slang`](https://github.com/source-academy/modules/wiki/System-Implementation#source-implementations-js-slang)
   * [Source Academy frontend `cadet-frontend`](https://github.com/source-academy/modules/wiki/System-Implementation#source-academy-frontend-cadet-frontend)
+
+The following pages contain more detailed information about the implementation of the current Source Modules system.
+
+* [System Implementation with Source Implementations `js-slang`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations)
+* [System Implementation with Source Academy Frontend `cadet-frontend`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
 
 # Introduction
 
