@@ -1,6 +1,7 @@
 The following group of pages will document about the implementation of the current Source Modules system.
 
-### Table of Contents
+
+**Table of Contents**
 
 * [**Introduction**](https://github.com/source-academy/modules/wiki/System-Implementation#introduction)
   * [Source Implementations `js-slang`](https://github.com/source-academy/modules/wiki/System-Implementation#source-implementations-js-slang)
