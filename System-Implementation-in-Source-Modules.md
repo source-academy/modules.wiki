@@ -20,4 +20,6 @@ By doing this, the result of evaluating the IIFE will be assigned to the symbol 
 
 The Source Modules system takes advantage of the benefits that come with the use of IIFEs. In the system, Source Modules bundles and tabs are transpiled into an IIFE which are thereafter served in the static server. As an example, the bundle of the `pix_n_flix` module can be seen [here](https://source-academy.github.io/modules/bundles/pix_n_flix.js). 
 
+This is somewhat similar to the CommonJS modules of NodeJS where JavaScript programs are wrapped in a function that takes in `exports`, `module`, `require`, `__filename` and `__dirname` as parameters as documented [here](https://nodejs.org/docs/latest/api/modules.html). 
+
 Read more about IIFEs [here](https://developer.mozilla.org/en-US/docs/Glossary/IIFE).
