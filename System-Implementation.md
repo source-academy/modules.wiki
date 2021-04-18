@@ -15,6 +15,8 @@ Applying this funciton on a Source program string will trigger the evaluation of
 
 ![`js-slang` `runInContext` flow](https://user-images.githubusercontent.com/61659443/115148794-caeb7f80-a093-11eb-9573-52764e14607c.png)
 
+The two main methods of evaluating a Source program is through the `js-slang` interpreter and transpiler with the transpiler being the default mode. Read more about how the Source Modules system is integrated into the two modes in the `js-slang` page in this section.
+
 Read more about the `js-slang` Source implementation library [here](https://github.com/source-academy/js-slang/wiki).
 
 ### `cadet-frontend`
