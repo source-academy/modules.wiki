@@ -1,5 +1,7 @@
 This page contains developer information regarding the interaction between the Source Modules system and the Source Academy frontend `cadet-frontend`.
 
+## The `debuggerContext` Object
+
 In the Redux store of the Source Academy frontend, there is the `debuggerContext` that Source Module developers should be concerned about. The `debuggerContext` is collected from the Saga middleware, specifically at `WorkspaceSaga` during evaluation of any Source program. After evaluation of the Source program, an action loaded with `debuggerContext` is dispatched. The corresponding reducer, `WorkspaceReducer`, saves the `debuggerContext` into the Redux store.
 
 Previously, there is almost no information passed by frontend to the Source Module's tabs. In other words, the Source Module tabs and bundle do not have direct access to the program being evaluated. 
