@@ -5,6 +5,7 @@
 * [**Home**](https://github.com/source-academy/modules/wiki)
 * [**Overview**](https://github.com/source-academy/modules/wiki/Overview)
 * [**System Implementation**](https://github.com/source-academy/modules/wiki/System-Implementation)
+  * [Source Implementation `js-slang`](https://github.com/source-academy/modules/wiki/Source-Modules-System-and-Source-Implementations)
 * [**Development**]()
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
