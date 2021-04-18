@@ -1,4 +1,4 @@
-The following group of pages will document about the implementation of the current Source Modules system.
+This group of pages will document about the implementation of the current Source Modules system.
 
 **Table of Contents**
 
