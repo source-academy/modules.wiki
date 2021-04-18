@@ -9,6 +9,7 @@
   * [Can a user on Source Academy import more than one module at once?](https://github.com/source-academy/modules/wiki/FAQs#can-a-user-on-source-academy-import-more-than-one-module-at-once)
 * [**Tabs**](https://github.com/source-academy/modules/wiki/FAQs#tabs)
   * [Why is my Tab not spawning on Source Academy?](https://github.com/source-academy/modules/wiki/FAQs#why-is-my-tab-not-spawning-on-source-academy)
+  * [How does the modules system handles css for the tabs?]()
 * [**Interaction with `js-slang`**](https://github.com/source-academy/modules/wiki/FAQs#interaction-with-js-slang)
   * [How can we switch to the Source interpreter rather than the Source transpiler?](https://github.com/source-academy/modules/wiki/FAQs#how-can-we-switch-to-the-source-interpreter-rather-than-the-source-transpiler)
 
@@ -86,6 +87,13 @@ Yes this is possible.
 * Check that `modules.json` in the root folder of the modules repository contains your module and your tab and that it is spelled correctly (eg. `{ module: { tabs: [ "Tab" ] } }`).
 * Refresh your browser with empty cache and hard reload. 
 * Build and restart your modules static server again with `yarn build` and `yarn serve`.
+
+### How does the modules system handles css for the tabs?
+> How to include css styles in the module tabs?
+
+Currently, two options are supported. 
+* [Inline styles](https://www.w3schools.com/react/react_css.asp), where styles are added as an object to the react component's `style` prop
+* CSS inside JavaScript (eg. [Styled Components](https://styled-components.com/))
 
 ## Interaction with `js-slang`
 
