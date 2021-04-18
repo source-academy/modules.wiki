@@ -2,3 +2,4 @@
 
 * [**Home**](https://github.com/source-academy/modules/wiki)
 * [**Overview**](https://github.com/source-academy/modules/wiki/Overview)
+* [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
