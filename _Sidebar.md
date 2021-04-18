@@ -13,7 +13,7 @@
     * [Tab]()
     * [API Documentation]()
     * [Developer Documentation]()
-  * [Making a Pull Request]()
+  * [Pull Request]()
 * [**Source Modules**]()
   * [`curves`](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation)
   * [`pix_n_flix`](https://github.com/source-academy/modules/wiki/%5Bpix_n_flix%5D-Developer-Documentation)
