@@ -7,7 +7,7 @@
 * [**Overview**](https://github.com/source-academy/modules/wiki/Overview)
 * **Development**
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
-  * File Structure
+  * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
 * **Module Implementation**
 * **System Implementation**
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
