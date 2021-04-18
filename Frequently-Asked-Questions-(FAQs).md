@@ -47,6 +47,8 @@ An example of an implementation of this is from the `pix_n_flix` module. The imp
 ```
 As described in the paragraphs above, this return value of the `init()` function will be stored within the `debuggerContext` in `debuggerContext.result.value`. The `tab` associated with the rendering of the video and canvas element will then render the HTMLVideoElement and HTMLCanvasElement, before creating references to the respective elements and applying the `init()` function in `debuggerContext.result.value` in the component's `componentDidMount()` method. 
 
+See [here](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend#interaction-with-the-source-modules-bundle) for more information regarding this process. 
+
 ## Set Up and Configuration
 
 ### How do we use our own local version of the js-slang interpreter with the modules?
