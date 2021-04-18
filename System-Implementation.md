@@ -30,37 +30,4 @@ Read more about the `js-slang` Source implementation library [here](https://gith
 
 The `cadet-frontend` project contains information regarding the frontend of the Source Academy (https://source-academy.github.io/) immersive online experiential environment for learning programming, developed in the School of Computing at the National University of Singapore. This repository houses the sources for the frontend of the Source Academy, written in ReactJS with Redux.
 
-In the Redux store of the Source Academy frontend, there is the `debuggerContext` that Source Module developers should be concerned about. The `debuggerContext` is collected from the Saga middleware, specifically at `WorkspaceSaga` during evaluation of any Source program. After evaluation of the Source program, an action loaded with `debuggerContext` is dispatched. The corresponding reducer, `WorkspaceReducer`, saves the `debuggerContext` into the Redux store.
-
-Previously, there is almost no information passed by frontend to the Source Module's tabs. In other words, the Source Module tabs and bundle do not have direct access to the program being evaluated. 
-```
- ---> = data flow
- ---+ = child component (no data flow)               
-                                    
-program ---> sagas ---> front-end ---+ source module tab
-```
-In the event that the source module tab requires additional information, they have to invent a way to collect the information and pass it to their corresponding module tab. This introduces many 'inventive' ways throughout the code base for their data collection. 
-```
- ---> = data flow
- ---+ = child component (no data flow)
-
-                      _______________________
-                     |                       |  'inventive' collection of data from sagas
-                     |                       v               
-program ---> sagas ---> front-end ---+ source module tab
-```
-
-As such, the solution is to introduce a formalised pipeline such that module tabs are able to easily access their required information. The front-end now saves the required data and save it into the store, where module tabs can easily access the required information. This eliminates the need for other 'inventive' ways to be deployed and clutter the code base.
-
-```
- ---> = data flow
- ---+ = child component (no data flow)
-
-                            ------> redux store     
-                            |            |               
-program ---> sagas ---> front-end        | debuggerContext passed as react component props
-                            |            v
-                            ---+ source module tab
-```
-
 Read more about `cadet-frontend` the frontend of Source Academy [here](https://github.com/source-academy/cadet-frontend/wiki).
