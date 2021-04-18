@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 * [Infrastructure](https://github.com/source-academy/modules/wiki/FAQs#infrastructure)
   * [Could you explain more on the infrastructure of the modules system? Especially regarding how the bundle and tabs communicate.](https://github.com/source-academy/modules/wiki/FAQs#could-you-explain-more-on-the-infrastructure-of-the-modules-system-especially-regarding-how-the-bundle-and-tabs-communicate)
 * [Set Up and Configuration](https://github.com/source-academy/modules/wiki/FAQs#set-up-and-configuration)
