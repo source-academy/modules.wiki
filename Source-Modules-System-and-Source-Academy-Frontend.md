@@ -1,1 +1,1 @@
-This page
+This page contains developer information regarding the interaction between the Source Modules system and the Source Academy frontend `cadet-frontend`.
