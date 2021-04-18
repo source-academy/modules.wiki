@@ -1,1 +1,23 @@
 This page contains developer information regarding the Source Modules in the Source Modules system.
+
+## IIFE (Immediately Invoked Function Expression)
+
+An IIFE, also known as a Self-Executing Anonymous Function, is a way to execute functions immediately, as soon as they are created. They are very useful because they do not pollute the global object, and they are a simple way to isolate variable declarations. A simple example of an IIFE is shown below.
+```
+(function () {
+  const foo = "bar";
+  return foo;
+})();
+```
+In this example, the IIFE consists of a constant declaration where the string `"bar"` is assigned to the symbol `foo`. Thereafter, the value assigned to the symbol `foo` within the function body is returned from the IIFE. This IIFE can be consumed in the following way.
+```
+const result = (function () {
+  const foo = "bar";
+  return foo;
+})();
+```
+By doing this, the result of evaluating the IIFE will be assigned to the symbol `result` which can be used by the program that is consuming the IIFE. In this contrived example, `result` will evaluate to the string `"bar"`. 
+
+The Source Modules system takes advantage of the benefits that come with the use of IIFEs. In the system, Source Modules bundles and tabs are transpiled into an IIFE which are thereafter served in the static server. As an example, the bundle of the `pix_n_flix` module can be seen [here](https://source-academy.github.io/modules/bundles/pix_n_flix.js). 
+
+Read more about IIFEs [here](https://developer.mozilla.org/en-US/docs/Glossary/IIFE).
