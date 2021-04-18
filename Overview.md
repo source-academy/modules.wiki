@@ -8,7 +8,7 @@ This page contains information regarding the overview of the Source Modules syst
 
 ## Motivation
 
-The project was suggested by Prof Martin Henz who first proposed to include import statements in the Source Language. This move aims to achieve 3 main things: 
+The project was suggested by Prof Martin Henz who first proposed to include import statements in the Source Language in the `js-slang` issue [here](https://github.com/source-academy/js-slang/issues/399). This move aims to achieve 3 main things: 
 1. To demystify module loading for students. Source would be in line with other programming languages where imported functionality is explicitly named in programs. 
 2. To simplify the Source Academy user interface. There will no longer be a need for a “library” menu.
 3. To simplify Source implementation tools. Imported names will all be explicitly mentioned in the Source program.
