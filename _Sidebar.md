@@ -4,6 +4,7 @@
 
 * [**Home**](https://github.com/source-academy/modules/wiki)
 * [**Overview**](https://github.com/source-academy/modules/wiki/Overview)
+* [**System Implementation**]()
 * [**Development**]()
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
@@ -12,7 +13,6 @@
     * [Tab]()
     * [API Documentation]()
     * [Developer Documentation]()
-* [**System Implementation**]()
 * [**Source Modules**]()
   * [`curves`](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation)
   * [`pix_n_flix`](https://github.com/source-academy/modules/wiki/%5Bpix_n_flix%5D-Developer-Documentation)
