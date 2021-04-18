@@ -9,7 +9,7 @@
   * [Can a user on Source Academy import more than one module at once?](https://github.com/source-academy/modules/wiki/FAQs#can-a-user-on-source-academy-import-more-than-one-module-at-once)
 * [**Tabs**](https://github.com/source-academy/modules/wiki/FAQs#tabs)
   * [Why is my Tab not spawning on Source Academy?](https://github.com/source-academy/modules/wiki/FAQs#why-is-my-tab-not-spawning-on-source-academy)
-  * [How does the modules system handles css for the tabs?]()
+  * [How does the modules system handles css for the tabs?](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs)#how-does-the-modules-system-handles-css-for-the-tabs)
 * [**Interaction with `js-slang`**](https://github.com/source-academy/modules/wiki/FAQs#interaction-with-js-slang)
   * [How can we switch to the Source interpreter rather than the Source transpiler?](https://github.com/source-academy/modules/wiki/FAQs#how-can-we-switch-to-the-source-interpreter-rather-than-the-source-transpiler)
 
