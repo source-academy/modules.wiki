@@ -12,7 +12,7 @@
     * Bundle
     * Tab
     * API Documentation
-    * Developmer Documentation
+    * Developer Documentation
 * **System Implementation**
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
 
