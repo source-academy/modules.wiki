@@ -1,13 +1,15 @@
-* [Infrastructure](https://github.com/source-academy/modules/wiki/FAQs#infrastructure)
+## Contents
+
+* [**Infrastructure**](https://github.com/source-academy/modules/wiki/FAQs#infrastructure)
   * [Could you explain more on the infrastructure of the modules system? Especially regarding how the bundle and tabs communicate.](https://github.com/source-academy/modules/wiki/FAQs#could-you-explain-more-on-the-infrastructure-of-the-modules-system-especially-regarding-how-the-bundle-and-tabs-communicate)
-* [Set Up and Configuration](https://github.com/source-academy/modules/wiki/FAQs#set-up-and-configuration)
+* [**Set Up and Configuration**](https://github.com/source-academy/modules/wiki/FAQs#set-up-and-configuration)
   * [How do we use our own local version of the js-slang interpreter with the modules?](https://github.com/source-academy/modules/wiki/FAQs#how-do-we-use-our-own-local-version-of-the-js-slang-interpreter-with-the-modules)
   * [Is it possible to be using modules served from more than one location simultaneously?](https://github.com/source-academy/modules/wiki/FAQs#is-it-possible-to-be-using-modules-served-from-more-than-one-location-simultaneously)
-* [Language Specifications](https://github.com/source-academy/modules/wiki/FAQs#language-specifications)
+* [**Language Specifications**](https://github.com/source-academy/modules/wiki/FAQs#language-specifications)
   * [Can a user on Source Academy import more than one module at once?](https://github.com/source-academy/modules/wiki/FAQs#can-a-user-on-source-academy-import-more-than-one-module-at-once)
-* [Tabs](https://github.com/source-academy/modules/wiki/FAQs#tabs)
+* [**Tabs**](https://github.com/source-academy/modules/wiki/FAQs#tabs)
   * [Why is my Tab not spawning on Source Academy?](https://github.com/source-academy/modules/wiki/FAQs#why-is-my-tab-not-spawning-on-source-academy)
-* [Interaction with `js-slang`](https://github.com/source-academy/modules/wiki/FAQs#interaction-with-js-slang)
+* [**Interaction with `js-slang`**](https://github.com/source-academy/modules/wiki/FAQs#interaction-with-js-slang)
   * [How can we switch to the Source interpreter rather than the Source transpiler?](https://github.com/source-academy/modules/wiki/FAQs#how-can-we-switch-to-the-source-interpreter-rather-than-the-source-transpiler)
 
 ---
