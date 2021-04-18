@@ -8,7 +8,11 @@
 * **Development**
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
-* **Module Implementation**
+  * Creating A Module
+    * Bundle
+    * Tab
+    * API Documentation
+    * Developmer Documentation
 * **System Implementation**
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
 
