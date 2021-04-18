@@ -35,6 +35,8 @@ Check out the Source Modules generated API documentation [here](https://source-a
 
 ## Terminologies
 
+These are the 3 main terms the project will be using to refer to the individual components of the Source Modules system. Please follow the set of definitions below to avoid any inconsistencies. 
+
 | **Term**   | **Description**                                                    |
 | ---------- | ------------------------------------------------------------------ |
 | **Module** | A set of **one** bundle _with the same name_ and **some/no** tabs. |
