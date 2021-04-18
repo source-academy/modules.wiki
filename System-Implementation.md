@@ -26,7 +26,7 @@ The two main methods of evaluating a Source program is through the `js-slang` in
 
 Read more about the `js-slang` Source implementation library [here](https://github.com/source-academy/js-slang/wiki).
 
-## Source Academy frontend `cadet-frontend`
+## Source Academy Frontend `cadet-frontend`
 
 The `cadet-frontend` project contains information regarding the frontend of the Source Academy (https://source-academy.github.io/) immersive online experiential environment for learning programming, developed in the School of Computing at the National University of Singapore. This repository houses the sources for the frontend of the Source Academy, written in ReactJS with Redux.
 
