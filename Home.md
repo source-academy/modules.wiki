@@ -1,14 +1,19 @@
-## Source Module System
-Welcome to the Source Module System wiki homepage!  
+Welcome to the Source Modules wiki. This wiki serves to contain long-form informative content related to the Source Modules system and its modules. Refer to the sidebar for more information.
 
-Refer to the side bar for more information regarding the module system.
+Try out Source Academy [here](https://source-academy.github.io/). 
 
-## Introduction
-The Source Module System aims to decouple modules from js-slang and cadet-frontend, enhancing module flexibility, as well as to create opportunities for modules to create user interfaces (the side content tabs) to interact with the development environment (Source Academy). 
+Check out the Source Modules generated API documentation [here](https://source-academy.github.io/modules/documentation).
 
-The Source Module System renders the relevant side content tabs when needed and allows future students to easily contribute to the modules repository easily without having to touch source academy’s js-slang or cadet-frontend repository.
+## Aims
+
+1. Decouple _Source_ modules from the frontend and backend of Source Academy, as well as the implementation of _Source_ language, enhancing the flexibility of _Source_ modules.
+2. Optionally render interactive user interfaces for students to use with Source Academy to enhance their learning experience.
+3. Allow ease of collaboration and promotes contribution to the modules ecosystem without a steep learning curve. 
 
 ## Terminologies
-**Module**&nbsp; &nbsp; &nbsp; A set of one bundle (of the same name) and multiple optional tabs.  
-**Bundle**&nbsp; &nbsp; &nbsp; &nbsp;The suite of functions that are provided by the module.  
-**Tab**&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;A user interface used by the module. (Optional)
+
+| **Term**   | **Description**                                                    |
+| ---------- | ------------------------------------------------------------------ |
+| **Module** | A set of **one** bundle _with the same name_ and **some/no** tabs. |
+| **Bundle** | The suite of functions that are provided by the module.            |
+| **Tab**    | A user interface used by the module.                               |
