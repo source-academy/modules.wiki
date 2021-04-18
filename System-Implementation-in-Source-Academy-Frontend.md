@@ -34,3 +34,68 @@ program ---> sagas ---> front-end        | debuggerContext passed as react compo
                             |            v
                             ---+ source module tab
 ```
+
+## Interaction with the Source Module's Bundle
+
+Most likely, there is going to be a need for interaction between the Source Module tab and the Source Module bundle. For example, in the `pix_n_flix` module, we would need a way to somehow let the Source Module tab know that we need to render the `HTMLVideoElement` with the provided video filter. This is achieved through the `debuggerContext` object where information related to the evaluation of the Source program is saved. A more detailed explanation of the `debuggerContext` object is available in the previous section. 
+
+Within the `debuggerContext` object received in the Source Module tab as react component props, there exists a `result` property that contains the result of the evaluation of the last statement of the Source program string. The interaction between the Source Module bundles and tabs currently take advantage of this. Currently, the system mandates that the Source program's last statement returns an object that looks similar to the following type.
+```
+{
+  toReplString: () => string;
+  init: ( ... ) => any;
+}
+```
+As described in the paragraphs above, this return value of the `init()` function will be stored within the `debuggerContext` in `debuggerContext.result.value`. As a result, the Source Module tab will have to access the result's value in the `debuggerContext` to retrieve information related to the imported instance of the Source Module bundle. 
+
+### Example
+
+**In the Source Module's Bundle**
+```
+const arrayData = [];
+
+function save(array: any[]): void {
+  arrayData.push([...array]);
+}
+
+function start(): any {
+  return () => arrayData;
+}
+
+export default function (__params) {
+  return { save, start }
+}
+```
+
+**In the Source program evaluated**
+```
+import { save, start } from "bundle";
+
+// This program saves [0], [0,1], [0,1,2], [0,1,2,3] and [0,1,2,3,4] into the Source Module's bundle
+const newArray = [];
+for (let counter = 0; counter < 5; counter = counter + 1) {
+  newArray[counter] = counter;
+  save(newArray);
+}
+
+start();
+```
+
+**In the Source Module's tab**
+```
+import React from "react";
+
+...
+
+class Tab extends React.Component<Props,State> {
+  constructor(props) { ... }
+
+  // this.props.debuggerContext.result.value is the function () => arrayData
+  // since start(); was the last statement evaluated in the Source program and
+  // the implementation of the start() function in the bundle returns the function
+  
+  const getArraysState = () => this.props.debuggerContext.result.value();
+
+  ...
+}
+```
