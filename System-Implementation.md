@@ -13,7 +13,7 @@ runInContext(code: string, context: Context, options: Partial<IOptions> = {}): P
 
 Applying this funciton on a Source program string will trigger the evaluation of the provided Source program string. The object returned from `runInContext` is of `Result` type that contains the `value` which is the result of the last statement in the evaluation of the Source program string. Below is a brief overview of the evaluation process of the `runInContext` function exposed by the Source implementation library.  
 
-![`js-slang` `runInContext` flow](https://user-images.githubusercontent.com/61659443/115148692-4ef13780-a093-11eb-9cac-db8683a5ce34.png)
+![`js-slang` `runInContext` flow](https://user-images.githubusercontent.com/61659443/115148742-97a8f080-a093-11eb-8ad3-7683b7838c52.png)
 
 Read more about the `js-slang` Source implementation library [here](https://github.com/source-academy/js-slang/wiki).
 
