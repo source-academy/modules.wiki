@@ -27,12 +27,6 @@ Check out the Source Modules generated API documentation [here](https://source-a
 | **Module** | **Tabs** | **Summary**                                                                                                              |
 | ---------- | -------- | ------------------------------------------------------------------------------------------------------------------------ |
 
-## Aims
-
-1. Decouple _Source_ modules from the frontend and backend of Source Academy, as well as the implementation of _Source_ language, enhancing the flexibility of _Source_ modules.
-2. Optionally render interactive user interfaces for students to use with Source Academy to enhance their learning experience.
-3. Allow ease of collaboration and promotes contribution to the modules ecosystem without a steep learning curve. 
-
 ## Terminologies
 
 These are the 3 main terms the project will be using to refer to the individual components of the Source Modules system. Please follow the set of definitions below to avoid any inconsistencies. 
