@@ -14,7 +14,7 @@
   * [Creating A Module](https://github.com/source-academy/modules/wiki/Creating-A-New-Module)
     * [Bundle]()
     * [Tab]()
-    * [API Documentation]()
+    * [API Documentation](https://github.com/source-academy/modules/wiki/Source-Modules-API-Documentation)
     * [Developer Documentation]()
   * [Pull Request]()
 * [**Source Modules**]()
