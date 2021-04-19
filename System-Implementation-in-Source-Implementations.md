@@ -1,5 +1,11 @@
 This page contains developer information regarding the interaction between the Source Modules system and Source implementations `js-slang`.
 
+**Table of Contents**
+* [**Source Module Bundle**](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations#source-module-bundle)
+  * [Transpiler](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations#transpiler)
+  * [Interpreter](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations#interpreter)
+* [**Source Module Tab**](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations#source-module-tab)
+
 ## Source Module Bundle
 
 The Source Module Bundle is the core of the logic related to the Source Module provided functions. As explained in the Source Modules Implementation page [here](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Modules), the Source Module Bundle is served as an IIFE. 
