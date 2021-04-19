@@ -24,4 +24,4 @@ This is somewhat similar to the CommonJS modules of NodeJS where JavaScript prog
 
 As an example, the bundle of the `pix_n_flix` module can be seen [here](https://github.com/source-academy/modules/blob/gh-pages/bundles/pix_n_flix.js). 
 
-Read more about IIFEs [here](https://developer.mozilla.org/en-US/docs/Glossary/IIFE).
+Read more about IIFEs [here](https://en.wikipedia.org/wiki/Immediately_invoked_function_expression).
