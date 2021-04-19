@@ -1,6 +1,6 @@
-This page goes into detail about the current automatic module documentation system and how to use it.
+This page goes into detail about the current automatic Source Module API documentation system and how to use it.
 
-The current documentation for the available modules can be found [here](https://source-academy.github.io/modules/documentation/). 
+The current API documentation for the Source Modules can be found [here](https://source-academy.github.io/modules/documentation/). 
 
 ### Documentation System
 
