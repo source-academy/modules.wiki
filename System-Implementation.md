@@ -12,9 +12,9 @@ The following pages contain more detailed information about the implementation o
 * [System Implementation with Source Implementations `js-slang`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations)
 * [System Implementation with Source Academy Frontend `cadet-frontend`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
 
-# Introduction
+## Introduction
 
-## Source Implementations `js-slang`
+### Source Implementations `js-slang`
 
 The `js-slang` library contains the open-source implementations of the programming language Source. Source is a series of small subsets of JavaScript, designed for teaching university-level programming courses for computer science majors, following Structure and Interpretation of Computer Programs, JavaScript Adaptation (https://source-academy.github.io/sicp/).
 
@@ -31,7 +31,7 @@ The two main methods of evaluating a Source program is through the `js-slang` in
 
 Read more about the `js-slang` Source implementation library [here](https://github.com/source-academy/js-slang/wiki).
 
-## Source Academy Frontend `cadet-frontend`
+### Source Academy Frontend `cadet-frontend`
 
 The `cadet-frontend` project contains information regarding the frontend of the Source Academy (https://source-academy.github.io/) immersive online experiential environment for learning programming, developed in the School of Computing at the National University of Singapore. This repository houses the sources for the frontend of the Source Academy, written in ReactJS with Redux.
 
