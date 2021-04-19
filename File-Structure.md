@@ -54,7 +54,7 @@ Below is an example of `modules.json` with the `pix_n_flix` Source Module.
 ```
 {
   "pix_n_flix": {
-    tabs: [ "Pixnflix" ]
+    "tabs": [ "Pixnflix" ]
   }
 }
 ```
