@@ -8,6 +8,7 @@ This group of pages will document about the implementation of the current Source
 
 The following pages contain more detailed information about the implementation of the current Source Modules system.
 
+* [System Implementation within Source Modules](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Modules)
 * [System Implementation with Source Implementations `js-slang`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations)
 * [System Implementation with Source Academy Frontend `cadet-frontend`](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
 
