@@ -10,7 +10,7 @@ The following two subsections assumes that the reader understands the content hi
 
 ### Transpiler
 
-![Source Modules System Transpiler Implementation](https://user-images.githubusercontent.com/61659443/115221093-e316d980-a13b-11eb-8001-ad36d47d14be.png)
+![Source Modules System Transpiler Implementation](https://user-images.githubusercontent.com/61659443/115221365-27a27500-a13c-11eb-8c0a-c37866fbd9f6.png)
 
 The transpilation step of the Source Implementations `js-slang` takes in a Source abstract syntax tree (Source AST) and performs some operations using the Source AST. The Source AST consists of import nodes that are the nodes that concerns the Source Modules system. These import nodes are converted from import statements in the Source program string. An example of such an import statement is shown below.
 ```
