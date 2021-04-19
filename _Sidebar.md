@@ -8,7 +8,7 @@
   * [Source Modules](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Modules)
   * [Source Implementation](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations)
   * [Source Academy Frontend](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
-* [**Development**]()
+* [**Development Guide**](https://github.com/source-academy/modules/wiki/Development-Guide)
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
   * [Creating A Module]()
