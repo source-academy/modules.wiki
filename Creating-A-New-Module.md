@@ -1,13 +1,29 @@
-Below is a brief walkthrough of how to create a sample module called `test`, consisting of a bundle `test` and tab `Test`.
+This page contains a guide for Source Module authors to create their very own Source Module, complete with a bundle and a tab. The following set of pages assumes knowledge of the contents highlighted in the preceding 3 pages, namely the Development Guide page [here](https://github.com/source-academy/modules/wiki/Development-Guide), the Getting Started page [here](https://github.com/source-academy/modules/wiki/Getting-Started) and the File page [here](https://github.com/source-academy/modules/wiki/File-Structure).
 
-1. Follow the steps to setup modules [here](https://github.com/source-academy/modules#clone-install-dependencies-and-compile-modules).  
+### Introduction
 
-2. Run `yarn module` and choose the following options:
+In this guide, we will be creating a Source Module called `drawing`. This example Source Module aims to give Source programs the opportunity to draw onto a HTML Canvas element, using a two dimensional array of pixels. Each pixel is a length 4 array of integers between 0 and 255 inclusive for the red, blue, green and alpha components respectively. 
+
+### Creating the Module
+
+Ensure that your Source Modules code repository has alredy been set up properly. If this is not the case, please refer to the guide [here](https://github.com/source-academy/modules/wiki/Getting-Started) on how to set up a local copy of the Source Modules code repository with the Source Implementations `js-slang` and Source Academy Frontend `cadet-frontend`. 
+
+To create a new module, run the `module` script in your favourite shell's command line interface at the root directory of the Source Modules code repository. Answer the questions that follow accordingly. 
 ```
-$ What would you like to create? (module/tab)
-> module
-$ What is the name of your new module? (eg. binary_tree)
-> test
+yarn run module
+> What would you like to create? (module/tab)
+module
+> What is the name of your new module? (eg. binary_tree)
+drawing
+```
+
+Your new `drawing` Source module should be added into the `modules.json` manifest file automatically with no tabs. A new folder `drawing` should also be created within the `src/bundles` directory consisting of a single file `index.ts` that is the entry point to your Source Module Bundle's implementation. Below is the updated `modules.json` file.
+```
+{ ..., "test": { "tabs": [] }, ... }
+```
+And below is the updated repository structure of the `src` directory
+```
+
 ```
 
 3. Edit `src/bundles/test/index.ts`
