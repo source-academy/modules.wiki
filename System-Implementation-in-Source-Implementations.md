@@ -58,4 +58,10 @@ As part of the Source program interpreter, the import nodes in the AST is used t
 
 ## Source Module Tab
 
+![Source Modules System Tab Implementation](https://user-images.githubusercontent.com/61659443/115224953-1d827580-a140-11eb-854d-c80ea5920c02.png)
+
 The Source Module Bundle is the core of the code related to the Source Module's user interface in the Source Academy side content tabs. 
+
+During the evaluation of Source Implementation `js-slang`s `runInContext` method, a `Context` object is passed into the method as an argument. The `Context` stores information related to things like the Source language version used, runtime options, execution method and Source language variant. This `Context` object, is then used during the evaluation and returned as part of the `Result` of the evaluation of the Source program string. 
+
+As part of the `Context` object in the `runInContext` method, a new property `modules` is added to store all the Source Module Tabs corresponding to the Source Modules imported in the Source program string. The Source Modules' Tabs are pushed into the array during a function application of `appendModuleTabsToContext` with the Source AST supplied as an argument after the parsing step of the `runInContext` method. The function `appendModuleTabsToContext` retrieves all the Source Module Tabs from the static server corresponding to all the Source Modules imported, and appends the IIFE JavaScript string to the `modules` array inside the `Context` object, which is then return from the `runInContext` function. 
