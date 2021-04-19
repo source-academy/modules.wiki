@@ -11,7 +11,7 @@
 * [**Development Guide**](https://github.com/source-academy/modules/wiki/Development-Guide)
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
-  * [Creating A Module]()
+  * [Creating A Module](https://github.com/source-academy/modules/wiki/Creating-A-New-Module)
     * [Bundle]()
     * [Tab]()
     * [API Documentation]()
