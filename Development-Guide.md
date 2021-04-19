@@ -19,3 +19,6 @@ yarn run <script>
 | `test:watch`    | Run all unit tests, watch files for changes and rerun tests related to changed files.                |
 
 ## Coding Standards
+
+As with the other Source Academy code repositories, we practice [KISS](https://en.wikipedia.org/wiki/KISS_principle) and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself) within the code repository. In addition to that, we practice additional constraints to keep the code base consistent. These constraints will be automatically identified and highlighted to the developer when the `lint` script is executed. 
+
