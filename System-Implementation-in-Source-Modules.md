@@ -22,6 +22,6 @@ The Source Modules system takes advantage of the benefits that come with the use
 
 This is somewhat similar to the CommonJS modules of NodeJS where JavaScript programs are wrapped in a function that takes in `exports`, `module`, `require`, `__filename` and `__dirname` as parameters as documented [here](https://nodejs.org/docs/latest/api/modules.html). 
 
-As an example, the bundle of the `pix_n_flix` module can be seen [here](https://source-academy.github.io/modules/bundles/pix_n_flix.js). 
+As an example, the bundle of the `pix_n_flix` module can be seen [here](https://github.com/source-academy/modules/blob/gh-pages/bundles/pix_n_flix.js). 
 
 Read more about IIFEs [here](https://developer.mozilla.org/en-US/docs/Glossary/IIFE).
