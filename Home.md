@@ -18,17 +18,17 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 **Sample Modules**
 
-| **Module**   | **Tabs** | **Summary**                                                                        |
-| ------------ | -------- | ---------------------------------------------------------------------------------- |
-| binary_trees | none     | The binary_trees module provide functions for creating and modifying binary trees. |
-| repeat       | Repeat   | The repeat module allows Source programs to repeat function applications.          |
+| **Module**     | **Tabs** | **Summary**                                                                        |
+| -------------- | -------- | ---------------------------------------------------------------------------------- |
+| `binary_trees` | none     | The binary_trees module provide functions for creating and modifying binary trees. |
+| `repeat`       | Repeat   | The repeat module allows Source programs to repeat function applications.          |
 
 **Active Modules**
 
-| **Module** | **Tabs** | **Summary**                                                                      |
-| ---------- | -------- | -------------------------------------------------------------------------------- |
-| curves     | Curves   | The curves module provides functions for drawing curves.                         |
-| pix_n_flix | Pixnflix | The pix_n_flix module allows Source programs to process still images and videos. |
+| **Module**   | **Tabs** | **Summary**                                                                      |
+| ------------ | -------- | -------------------------------------------------------------------------------- |
+| `curves`     | Curves   | The curves module provides functions for drawing curves.                         |
+| `pix_n_flix` | Pixnflix | The pix_n_flix module allows Source programs to process still images and videos. |
 
 **Inactive Modules**
 
