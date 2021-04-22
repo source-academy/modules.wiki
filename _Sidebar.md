@@ -18,6 +18,7 @@
     * [Developer Documentation]()
   * [Pull Request]()
 * [**Source Modules**]()
+  * [`copy_gc` & `mark_sweep`](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-Developer-Documentation)
   * [`curves`](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation)
   * [`pix_n_flix`](https://github.com/source-academy/modules/wiki/%5Bpix_n_flix%5D-Developer-Documentation)
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
