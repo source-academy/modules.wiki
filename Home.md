@@ -27,9 +27,9 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 | **Module**   | **Tabs**  | **Summary**                                                                      |
 | ------------ | --------- | -------------------------------------------------------------------------------- |
-| `copy_gc`    | CopyGc    |  |
+| `copy_gc`    | CopyGc    | Visualise Source implementation of stop and copy garbage collection.             |
 | `curves`     | Curves    | The curves module provides functions for drawing curves.                         |
-| `mark_sweep` | MarkSweep |  |
+| `mark_sweep` | MarkSweep | Visualise Source implementation of mark and sweep garbage collection             |
 | `pix_n_flix` | Pixnflix  | The pix_n_flix module allows Source programs to process still images and videos. |
 
 **Inactive Modules**
