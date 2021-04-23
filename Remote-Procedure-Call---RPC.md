@@ -6,6 +6,7 @@ RPC is implemented using the Source Academy Module feature. The module is named 
 The RPC also allows sharing of values in Source programs. These include numbers, strings, booleans, null and undefined. The sharing of arrays of arbitrary nesting is also allowed, along with lists and pairs which resolve into arrays themselves.
 
 # User Documentation
+To start off, the functions mentioned above must be imported from the module 'rpc' using Source's `import` statement. The behaviour of the aforementioned functions is described as follows: -
 
 # Prerequisites
 
