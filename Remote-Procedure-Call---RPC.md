@@ -27,24 +27,24 @@ The functions `share` and `connect` are the core of this module, and their async
 The following are code examples of correct module usage: -
 
 ```
-\* USER A *\
+/* USER A */
 const xs = list(1, 2, 3, 4, 5);
 const token = share(xs);
 executeAfter(token, display);
 
 display('Sharing initiated');
 
-\* 
+/* 
 A token 's' gets displayed in A's REPL after `Sharing initiated` is first printed. 
 'Sharing initiated' is printed first since executeAfter needs to wait for the promise returned by share to get resolved.
-*\
+*/
 
-\* USER B *\
-\\ Assume the constant s is the token shared by A to B.
+/* USER B */
+// Assume the constant s is the token shared by A to B.
 const dataPromise = connect(s);
 executeAfter(dataPromise, display);
 
-\* The list of numbers from 1 to 5 gets displayed in B's REPL *\
+/* The list of numbers from 1 to 5 gets displayed in B's REPL */
 ```
 
 # Prerequisites and Resources
