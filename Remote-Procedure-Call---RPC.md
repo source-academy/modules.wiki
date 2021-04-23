@@ -9,6 +9,19 @@ The RPC also allows sharing of values in Source programs. These include numbers,
 
 # Prerequisites
 
+This system requires an understanding and familiarity with a broad range of CS topics/subdomains. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
+
+Since this project is written in Typescript, familiarity with Typescript/Javascript (JS) is required.
+
+### Basics
+
+* [How Javascript works in the browser](https://medium.com/jspoint/how-javascript-works-in-browser-and-node-ab7d0d09ac2f)
+* [https://www.youtube.com/watch?v=cCOL7MC4Pl0](The JavaScript Event Loop explained [Video])
+* An understanding of asynchronous and concurrent program execution
+* 
+
+### Advanced
+
 # System Overview
 
 ![system_overview](https://i.imgur.com/Cm0Ce7E.png)
