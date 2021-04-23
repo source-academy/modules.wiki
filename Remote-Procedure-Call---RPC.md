@@ -9,6 +9,8 @@ The RPC also allows sharing of values in Source programs. These include numbers,
 
 # System Overview
 
+![system_overview](https://imgur.com/Cm0Ce7E)
+
 # Semantical Specifications
 
 # Functions explanation
