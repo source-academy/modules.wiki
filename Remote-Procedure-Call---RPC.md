@@ -34,8 +34,10 @@ executeAfter(token, display);
 
 display('Sharing initiated');
 
-\* A token 's' gets displayed in A's REPL after `Sharing initiated` is first printed. 
-'Sharing initiated' is printed first since executeAfter needs to wait for the promise returned by share to get resolved. *\
+\* 
+A token 's' gets displayed in A's REPL after `Sharing initiated` is first printed. 
+'Sharing initiated' is printed first since executeAfter needs to wait for the promise returned by share to get resolved.
+*\
 
 \* USER B *\
 \\ Assume the constant s is the token shared by A to B.
