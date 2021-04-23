@@ -48,6 +48,7 @@ executeAfter(dataPromise, display);
 ```
 
 The next example demonstrates sharing functions. Keep in mind that a function call times out after **15 seconds** if the call hasn't been completed.
+
 ```
 /* USER A */
 
@@ -73,6 +74,50 @@ executeAfter(functionPromise, displayOfA => {
 display("Printing to A's REPL");
 
 /* 'Printing to A's REPL' gets printed in B's REPL first, following by 'Hi there' in A's REPL. */
+```
+
+The next example demonstrates the chaining of promises. Note that the return values of shared functions are also promises, so they must be used with `executeAfter`.
+
+```
+/* USER A */
+const xs = list(1, 2, 3, 4, 5);
+
+function sum(xs) {
+    display("Calculating sum of list");
+    return is_null(xs)
+        ? 0
+        : head(xs) + sum(tail(xs));
+}
+
+function share_and_display(x) {
+    const token = share(x);
+    executeAfter(token, display);
+}
+
+share_and_display(xs);
+share_and_display(sum);
+
+display('Sharing initiated');
+
+/* 
+Two tokens, s1 and s2 get displayed in A's REPL after `Sharing initiated` is first printed. 
+'Sharing initiated' is printed first since executeAfter needs to wait for the promise returned by share to get resolved.
+The token s1 corresponds to the list while s2 maps to the function.
+*/
+
+/* USER B */
+// Assume the constants s1 and s2 are the tokens shared by A to B.
+
+const dataPromise = connect(s1);
+executeAfter(dataPromise, data => {
+    const functionPromise = connect(s2);
+    executeAfter(functionPromise, f => {
+        const returnValue = f(data);
+        executeAfter(returnValue, display);
+    });
+});
+
+/* The value 15 gets printed in B's REPL. Before this, the display statement gets executed in the function sum and prints strings to A's REPL */
 ```
 
 # Prerequisites and Resources
