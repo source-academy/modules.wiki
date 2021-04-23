@@ -30,13 +30,13 @@ Since this project is written in Typescript, familiarity with Typescript/Javascr
 
 | Topic         | Reference Resource | 
 | ------------- |:-------------:| 
-| Source Academy Modules system      | [https://github.com/source-academy/modules/wiki](Modules wiki) | 
+| Source Academy Modules system      | [Modules Wiki](https://github.com/source-academy/modules/wiki) | 
 | Remote Procedure Calls | [https://en.wikipedia.org/wiki/Remote_procedure_call](Wikipedia Article) |
 | How Javascript is executed by the browser     | [How Javascript works in the browser](https://medium.com/jspoint/how-javascript-works-in-browser-and-node-ab7d0d09ac2f)      |  
 | Asynchronous and Concurrent program execution | [Video by Hussein Nasser](https://www.youtube.com/watch?v=0vFgKr5bjWI) |
 | Javascript Event Loop | [The JavaScript Event Loop explained](https://www.youtube.com/watch?v=cCOL7MC4Pl0) | 
-| Firestore Realtime Database | [https://firebase.google.com/docs/firestore/quickstart](Quickstart Guide) |
-| JavaScript Promises and async-await | [https://javascript.info/async](Series of articles) | 
+| Firestore Realtime Database | [Quickstart Guide](https://firebase.google.com/docs/firestore/quickstart) |
+| JavaScript Promises and async-await | [Series of articles](https://javascript.info/async) | 
 
 # System Overview
 
