@@ -11,6 +11,7 @@ To start off, the functions mentioned above must be imported from the module 'rp
 * `share` - Returns a promise that resolves to a token that uniquely identifies the shared data or function. `share` accepts data or functions as input and runs asynchronously. The obtained token, when shared to another user, can be supplied as input to the `connect` function to retrieve the shared data or function.
     * Parameter: `input` - Any value that occurs in a Source program.
     * Returns: A promise that resolves to a token that uniquely identifies the shared content. 
+
 * `connect` - Returns a promise that resolves to the content that is uniquely identified by the input token. The function throws an error if the input is invalid. `connect` executes **asynchronously** like `share`. 
 
 # Prerequisites
