@@ -182,7 +182,7 @@ More information about the semantics, specifications and the functions can be fo
 
 # Semantics and Specifications
 
-The specifications as well as the underlying semantics can be found in this [PDF](https://drive.google.com/file/d/1sAUSIjMMbqrGeK72NWRnC0Gz3wvsbEL9/view)
+The specifications as well as the underlying semantics can be found in this [PDF](https://drive.google.com/file/d/19LHavSPaMMhETqHr9alNcya9SZLWUuwK/view)
 
 # Applications and Uses
 
