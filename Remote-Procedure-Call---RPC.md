@@ -8,6 +8,9 @@ The RPC also allows sharing of values in Source programs. These include numbers,
 # User Documentation
 To start off, the functions mentioned above must be imported from the module 'rpc' using Source's `import` statement. The behaviour of the aforementioned functions is described as follows: -
 
+* `share` - Returns a promise that resolves to a token that uniquely identifies the shared data or function. `share` accepts data or functions as input and runs asynchronously. The obtained token, when shared to another user, can be supplied as input to the `connect` function to retrieve the shared data or function.
+* `connect` - Returns a promise that resolves to the content that is uniquely identified by the input token. The function throws an error if the input is invalid. `connect` executes **asynchronously** like `share`. 
+
 # Prerequisites
 
 This system requires an understanding and familiarity with a broad range of CS topics/subdomains. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
