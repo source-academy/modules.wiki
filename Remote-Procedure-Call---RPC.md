@@ -156,4 +156,8 @@ Since this project is written in Typescript, familiarity with Typescript/Javascr
 
 # Semantical Specifications
 
-# Functions explanation
+# Further Work and Improvements
+
+* Exploring other networking mechanisms for better performance. For example, webRTC can be explored for the communication between peers
+* Work with interpreted source. As highlighted in the semantical specifications document, the current system doesn't work when Source is interpreted directly. An improvement could be to make it work with the interpreter. 
+* Real-time dashboard to visualise sharing and connecting. To allow users to keep track of shared functions and connected functions in realtime, a dashboard can be created using the tab feature of the modules system. Such a feature could display, in realtime, statistics of all remote function calls and their return values. This would not only give the user a more clear picture of the system but also aid debugging. 
