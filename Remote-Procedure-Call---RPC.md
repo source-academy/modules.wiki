@@ -158,6 +158,16 @@ Since this project is written in Typescript, familiarity with Typescript/Javascr
 
 ![system_overview](https://i.imgur.com/Cm0Ce7E.png)
 
+RPC is implemented using the Source Module system. The back-end functions are defined in `src/bundles/rpc/index.ts`. This includes the exposed functions described above, as well as several internal functions.
+
+The system uses an intermediate real-time DB, Firestore, to facilitate storage and retrieval of shared content.
+
+When a user shares some data or function, the shared content is **marshalled** and stored in the `marshalled-data` Firestore Collection as a new Document. The ID of the document is encoded and returned as a token to the user. Currently, the encode function is rudimentary and just returns the input string. 
+
+If the function `connect` is called with this obtained token as input, the collection `marshalled-data` is queried for a Document whose ID matches the decoded token. If a document is found, the marshalled content is retrieved from the database. The client side then **unmarshalls** the content and returns it in the form of a promise.
+
+The realtime-DB only deals with marshalled data. Marshalling and unmarshalling are done on the client side before accessing the database.
+
 # Semantical Specifications
 
 # Applications and Uses
