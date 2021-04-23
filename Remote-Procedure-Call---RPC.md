@@ -14,20 +14,21 @@ To start off, the functions mentioned above must be imported from the module 'rp
 
 * `connect` - Returns a promise that resolves to the content that is uniquely identified by the input token. The function throws an error if the input is invalid. `connect` executes **asynchronously** like `share`. 
 
-# Prerequisites
+# Prerequisites and Resources
 
-This system requires an understanding and familiarity with a broad range of CS topics/subdomains. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
+This system requires an understanding and familiarity with a broad range of topics. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
 
 Since this project is written in Typescript, familiarity with Typescript/Javascript (JS) is required.
 
-### Basics
-
-* [How Javascript works in the browser](https://medium.com/jspoint/how-javascript-works-in-browser-and-node-ab7d0d09ac2f)
-* [https://www.youtube.com/watch?v=cCOL7MC4Pl0](The JavaScript Event Loop explained [Video])
-* An understanding of asynchronous and concurrent program execution
-* 
-
-### Advanced
+| Topic         | Reference Resource | 
+| ------------- |:-------------:| 
+| Source Academy Modules system      | [https://github.com/source-academy/modules/wiki](Modules wiki) | 
+| Remote Procedure Calls | [https://en.wikipedia.org/wiki/Remote_procedure_call](Wikipedia Article) |
+| How Javascript is executed by the browser     | [How Javascript works in the browser](https://medium.com/jspoint/how-javascript-works-in-browser-and-node-ab7d0d09ac2f)      |  
+| Asynchronous and Concurrent program execution | [https://www.youtube.com/watch?v=0vFgKr5bjWI](Video by Hussein Nasser) |
+| Javascript Event Loop | [https://www.youtube.com/watch?v=cCOL7MC4Pl0](The JavaScript Event Loop explained) | 
+| Firestore Realtime Database | [https://firebase.google.com/docs/firestore/quickstart](Quickstart Guide) |
+| JavaScript Promises and async-await | [https://javascript.info/async](Series of articles) | 
 
 # System Overview
 
