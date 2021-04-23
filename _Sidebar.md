@@ -22,6 +22,7 @@
     * [User Guide](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-User-Guide)
   * [`curves`](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation)
   * [`pix_n_flix`](https://github.com/source-academy/modules/wiki/%5Bpix_n_flix%5D-Developer-Documentation)
+  * [`source_rpc`](https://github.com/source-academy/modules/wiki/Remote-Procedure-Call---RPC)
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
 
 Try out Source Academy [here](https://source-academy.github.io/). 
