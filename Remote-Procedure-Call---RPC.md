@@ -160,6 +160,14 @@ Since this project is written in Typescript, familiarity with Typescript/Javascr
 
 # Semantical Specifications
 
+# Applications and Uses
+
+There are a number of possible scenarios where this module can be useful. A couple of ideas are listed here below: 
+
+* Peer-to-peer multiplayer gaming 
+* Running divide and conquer algorithms in a distributed manner
+* Tutor-student solution sharing for class assignments
+
 # Further Work and Improvements
 
 * Exploring other networking mechanisms for better performance. For example, webRTC can be explored for the communication between peers
