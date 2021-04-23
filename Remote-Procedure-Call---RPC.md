@@ -133,6 +133,10 @@ display(dataPromise);
 ```
 
 The above examples lead to undefined behaviour since the display statements will be executed synchronously. However, the execution of these statements is almost always faster than the time taken for the promises to be resolved, so the defined constants have undefined values.
+Caveats: -
+
+* Correct code may produce incorrect results if there are network related issues in either the client side or the server side.
+* Higher order functions will produce undefined behaviour when shared. This is because higher order functions can involve sharing of functions from both sides, which can and will force clients to redefine standard function definitions with `executeAfter` being used to deal with arguments. We've settled for a trade-off that allows easy sharing, but of functions that don't take in and return other functions.
 
 # Prerequisites and Resources
 
