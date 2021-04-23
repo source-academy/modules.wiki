@@ -120,6 +120,20 @@ executeAfter(dataPromise, data => {
 /* The value 15 gets printed in B's REPL. Before this, the display statement gets executed in the function sum and prints strings to A's REPL */
 ```
 
+Examples of incorrect module usage are as follows: -
+
+```
+const token = share(data);
+display(token);
+```
+
+```
+const dataPromise = connect(s);
+display(dataPromise);
+```
+
+The above examples lead to undefined behaviour since the display statements will be executed synchronously. However, the execution of these statements is almost always faster than the time taken for the promises to be resolved, so the defined constants have undefined values.
+
 # Prerequisites and Resources
 
 This system requires an understanding and familiarity with a broad range of topics. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
