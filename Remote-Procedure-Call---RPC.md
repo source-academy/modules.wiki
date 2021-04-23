@@ -13,6 +13,9 @@ To start off, the functions mentioned above must be imported from the module 'rp
     * Returns: A promise that resolves to a token that uniquely identifies the shared content. 
 
 * `connect` - Returns a promise that resolves to the content that is uniquely identified by the input token. The function throws an error if the input is invalid. `connect` executes **asynchronously** like `share`. 
+    * Parameter: `token` - A string token that uniquely identifies some shared content.
+    * Returns: A promise that resolves into the data or function that is identified by the input token.
+    * Throws: An error if the token is invalid.
 
 * `executeAfter` - Executes a call-back function after a promise is resolved. The value that the promise resolves into is supplied as input to the call-back function. This function must be used to deal with the returned promises of `connect` and `share`. Using promises as normal values in a program without `executeAfter` can lead to undefined behaviour.
     * Parameter: `promise` - A promise that resolves into some data or function.
