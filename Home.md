@@ -34,6 +34,6 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 **Inactive Modules**
 
-| **Module**   | **Tabs** | **Summary**                                                                                                              |
-| ------------ | -------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `source_rpc` | none     | |
+| **Module**   | **Tabs** | **Summary**                                                                           |
+| ------------ | -------- | ------------------------------------------------------------------------------------- |
+| `source_rpc` | none     | Allow a Source program to invoke a function that is defined in another address space. |
