@@ -47,6 +47,34 @@ executeAfter(dataPromise, display);
 /* The list of numbers from 1 to 5 gets displayed in B's REPL */
 ```
 
+The next example demonstrates sharing functions. Keep in mind that a function call times out after **15 seconds** if the call hasn't been completed.
+```
+/* USER A */
+
+
+const token = share(display);
+executeAfter(token, display);
+
+display('Sharing initiated');
+
+/* 
+A token 's' gets displayed in A's REPL after `Sharing initiated` is first printed. 
+'Sharing initiated' is printed first since executeAfter needs to wait for the promise returned by share to get resolved.
+*/
+
+/* USER B */
+// Assume the constant s is the token shared by A to B.
+
+const functionPromise = connect(s);
+executeAfter(functionPromise, displayOfA => {
+    displayOfA("Hi there");
+});
+
+display("Printing to A's REPL");
+
+/* 'Printing to A's REPL' gets printed in B's REPL first, following by 'Hi there' in A's REPL. */
+```
+
 # Prerequisites and Resources
 
 This system requires an understanding and familiarity with a broad range of topics. The following is a non-exhaustive but comprehensive list of topics and resources that should help a developer get started: 
