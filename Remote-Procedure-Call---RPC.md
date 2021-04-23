@@ -154,7 +154,7 @@ Since this project is written in Typescript, familiarity with Typescript/Javascr
 | Firestore Realtime Database | [Quickstart Guide](https://firebase.google.com/docs/firestore/quickstart) |
 | JavaScript Promises and async-await | [Series of articles](https://javascript.info/async) | 
 
-# System Overview
+# Developer Guide
 
 ![system_overview](https://i.imgur.com/Cm0Ce7E.png)
 
@@ -168,7 +168,19 @@ If the function `connect` is called with this obtained token as input, the colle
 
 The realtime-DB only deals with marshalled data. Marshalling and unmarshalling are done on the client side before accessing the database.
 
-# Semantical Specifications
+## Function Call Semantics
+
+Remote functions are marshalled into a JSON that contains a `uuid` to uniquely identify the shared function. As a function is shared, a listener is added on the client side that listens to changes inside the Firestore Collection `function-calls`. 
+
+When a shared function is unmarshalled and returned, another function is obtained. This function accepts an arbitrary number of arguments. When called, it creates a new Document in the collection 'function-calls' to represent a new function call. The arguments are marshalled and added to the newly created Document.
+
+If there is a new Document in `function-calls` that corresponds to the shared function, then the shared function is executed via the listener added earlier on the client side and the return value is updated in the Firestore Document.
+
+Once the call is completed and the return value is updated, the Document in `function-calls` is updated again, after which the return value is retrieved in the form of a promise.
+
+More information about the semantics, specifications and the functions can be found in the `Semantics and Specifications` section below.
+
+# Semantics and Specifications
 
 # Applications and Uses
 
