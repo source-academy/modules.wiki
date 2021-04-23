@@ -182,6 +182,8 @@ More information about the semantics, specifications and the functions can be fo
 
 # Semantics and Specifications
 
+The specifications as well as the underlying semantics can be found in this [PDF](https://drive.google.com/file/d/1sAUSIjMMbqrGeK72NWRnC0Gz3wvsbEL9/view)
+
 # Applications and Uses
 
 There are a number of possible scenarios where this module can be useful. A couple of ideas are listed here below: 
