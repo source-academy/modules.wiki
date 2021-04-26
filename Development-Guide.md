@@ -1,5 +1,16 @@
 This section of the Source Modules wiki contains information regarding creating a Source Module. Please read through this section thoroughly to get a better understanding of the Source Modules system and how to create your own Source Module. 
 
+**Table of Contents**
+
+* [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
+* [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
+* [Creating A Module](https://github.com/source-academy/modules/wiki/Creating-A-New-Module)
+  * [Bundle]()
+  * [Tab]()
+  * [API Documentation](https://github.com/source-academy/modules/wiki/Source-Modules-API-Documentation)
+  * [Developer Documentation]()
+* [Pull Requests]()
+
 ## Scripts
 
 This subsection of the page contains information about all the scripts used currently in the Source Modules project. To run a script, at the root directory of your copy of the Source Modules code repository on your local development machine, run the following command in your favourite shell's command-line interface.
