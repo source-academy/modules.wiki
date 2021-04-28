@@ -18,10 +18,10 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 **Sample Modules**
 
-| **Module**     | **Tabs** | **Summary**                                                                        |
-| -------------- | -------- | ---------------------------------------------------------------------------------- |
-| `binary_trees` | none     | The binary_trees module provide functions for creating and modifying binary trees. |
-| `repeat`       | Repeat   | The repeat module allows Source programs to repeat function applications.          |
+| **Module**    | **Tabs** | **Summary**                                                                       |
+| ------------- | -------- | --------------------------------------------------------------------------------- |
+| `binary_tree` | none     | The binary_tree module provide functions for creating and modifying binary trees. |
+| `repeat`      | Repeat   | The repeat module allows Source programs to repeat function applications.         |
 
 **Active Modules**
 
