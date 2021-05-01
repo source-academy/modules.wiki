@@ -12,7 +12,7 @@
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
   * [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
   * [Creating A Module](https://github.com/source-academy/modules/wiki/Creating-A-New-Module)
-    * [Bundle]()
+    * [Bundle](https://github.com/source-academy/modules/wiki/Creating-A-Bundle)
     * [Tab]()
     * [API Documentation](https://github.com/source-academy/modules/wiki/Source-Modules-API-Documentation)
     * [Developer Documentation]()
