@@ -1,10 +1,10 @@
 This page contains a guide for Source Module authors to create their very own Source Module, complete with a bundle and a tab. The following set of pages assumes knowledge of the contents highlighted in the preceding 3 pages, namely the Development Guide page [here](https://github.com/source-academy/modules/wiki/Development-Guide), the Getting Started page [here](https://github.com/source-academy/modules/wiki/Getting-Started) and the File page [here](https://github.com/source-academy/modules/wiki/File-Structure).
 
-### Introduction
+## Introduction
 
 In this guide, we will be creating a Source Module called `drawing`. This example Source Module aims to give Source programs the opportunity to draw onto a HTML Canvas element, using a two dimensional array of pixels. Each pixel is a length 4 array of integers between 0 and 255 inclusive for the red, blue, green and alpha components respectively. 
 
-### Creating the Source Module and Source Module Bundle
+## Creating the Source Module and Source Module Bundle
 
 Ensure that your Source Modules code repository has alredy been set up properly. If this is not the case, please refer to the guide [here](https://github.com/source-academy/modules/wiki/Getting-Started) on how to set up a local copy of the Source Modules code repository with the Source Implementations `js-slang` and Source Academy Frontend `cadet-frontend`. 
 
@@ -79,7 +79,7 @@ import { sample_function } from "drawing";
 sample_function(1);
 ```
 
-### Creating the Source Module Tab
+## Creating the Source Module Tab
 
 To add a new tab to your Source Module, run the `module` script in your favourite shell's command line interface at the root directory of the Source Modules code repository. Answer the questions that follow accordingly. 
 ```
