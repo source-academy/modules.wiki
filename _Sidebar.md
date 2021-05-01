@@ -20,7 +20,7 @@
 * [**Source Modules**]()
   * [`copy_gc` & `mark_sweep`](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-Developer-Documentation)
     * [User Guide](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-User-Guide)
-  * [`curves`](https://github.com/source-academy/modules/wiki/%5Bcurves%5D-Developer-Documentation)
+  * [`curve`](https://github.com/source-academy/modules/wiki/%5Bcurve%5D-Developer-Documentation)
   * [`pix_n_flix`](https://github.com/source-academy/modules/wiki/%5Bpix_n_flix%5D-Developer-Documentation)
   * [`rpc`](https://github.com/source-academy/modules/wiki/Remote-Procedure-Call---RPC)
 * [**FAQs**](https://github.com/source-academy/modules/wiki/Frequently-Asked-Questions-(FAQs))
