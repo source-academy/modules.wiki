@@ -1,6 +1,6 @@
 Welcome to the Source Modules wiki. This wiki serves to contain long-form informative content related to the Source Modules system and its modules. Refer to the sidebar for more information.
 
-Try out Source Academy [here](https://source-academy.github.io/). 
+Try out Source Academy [here](https://sourceacademy.org). 
 
 Check out the Source Modules generated API documentation [here](https://source-academy.github.io/modules/documentation).
 
