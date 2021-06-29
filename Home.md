@@ -4,7 +4,7 @@ Try out Source Academy [here](https://sourceacademy.org).
 
 Check out the Source Modules generated API documentation [here](https://source-academy.github.io/modules/documentation).
 
-## Terminologies
+## Terminology
 
 These are the 3 main terms the project will be using to refer to the individual components of the Source Modules system. Please follow the set of definitions below to avoid any inconsistencies. 
 
