@@ -20,17 +20,17 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 | **Module**    | **Tabs** | **Summary**                                                                       |
 | ------------- | -------- | --------------------------------------------------------------------------------- |
-| `binary_tree` | none     | The binary_tree module provide functions for creating and modifying binary trees. |
 | `repeat`      | Repeat   | The repeat module allows Source programs to repeat function applications.         |
 
 **Active Modules**
 
-| **Module**   | **Tabs**  | **Summary**                                                           |
-| ------------ | --------- | --------------------------------------------------------------------- |
-| `copy_gc`    | CopyGc    | Visualise Source implementation of stop and copy garbage collection.  |
-| `curves`     | Curves    | Provides functions for drawing curves.                                |
-| `mark_sweep` | MarkSweep | Visualise Source implementation of mark and sweep garbage collection. |
-| `pix_n_flix` | Pixnflix  | Allow Source programs to process still images and videos.             |
+| **Module**   | **Tabs**  | **Summary**                                                                       |
+| ------------ | --------- | --------------------------------------------------------------------------------- |
+| `binary_tree` | none     | The binary_tree module provide functions for creating and modifying binary trees. |
+| `curves`     | Curves    | Provides functions for drawing curves.                                            |
+| `pix_n_flix` | Pixnflix  | Allow Source programs to process still images and videos.                         |
+| `copy_gc`    | CopyGc    | Visualise Source implementation of stop and copy garbage collection.              |
+| `mark_sweep` | MarkSweep | Visualise Source implementation of mark and sweep garbage collection.             |
 
 **Inactive Modules**
 
