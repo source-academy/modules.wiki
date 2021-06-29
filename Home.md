@@ -10,7 +10,7 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 | **Term**   | **Description**                                                    |
 | ---------- | ------------------------------------------------------------------ |
-| **Module** | A set of **one** bundle _with the same name_ and **some/no** tabs. |
+| **Module** | A set of **one** bundle and **zero or more** tabs. |
 | **Bundle** | The suite of functions that are provided by the module.            |
 | **Tab**    | A user interface used by the module.                               |
 
