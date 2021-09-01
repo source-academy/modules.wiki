@@ -37,7 +37,7 @@ The `curves` module allow user to create, transform and render curves of various
 
 ## Gallery
 <p align="center">
-  <a href="https://share.sourceacademy.nus.edu.sg/i9o4d"><img width="274" src="https://i.imgur.com/wdCQwgR.gif" title="Heart"/></a>
+  <a href="https://share.sourceacademy.nus.edu.sg/curve"><img width="274" src="https://i.imgur.com/wdCQwgR.gif" title="Heart"/></a>
 </p>
 
 Click the images for the sample code.
