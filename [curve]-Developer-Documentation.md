@@ -43,7 +43,7 @@ The `curves` module allow user to create, transform and render curves of various
 Click the images for the sample code.
 
 ## Documentation
-Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curves.html) for more information on each exposed function's specifications.
+Refer to the module's [documentation](https://source-academy.github.io/modules/documentation/modules/curve.html) for more information on each exposed function's specifications.
 
 ## Pre-requisites
 - The project requires some basic knowledge about **React**, including the usage of props/state.
