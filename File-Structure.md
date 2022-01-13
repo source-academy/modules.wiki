@@ -1,6 +1,6 @@
-This page serves to contain up to date information regarding the current file structure of the Source Modules code repository. 
+This page serves to contain up-to-date information on this repository's file structure.
 
-### Current Structure
+### Current File Structure
 ```
 .
 ├── .github                 # Github related files (Pull request & issue templates and workflows)
@@ -27,7 +27,7 @@ This page serves to contain up to date information regarding the current file st
 └── yarn.lock               # Data related to project dependencies
 ```
 
-The Source Modules project root directory contains afew main folders and files elaborated in the table below.
+The root directory contains a few main folders and files elaborated on in the table below:
 
 | **Name**       | **Description** |
 | -------------- | --------------- |
