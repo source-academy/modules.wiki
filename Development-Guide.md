@@ -1,15 +1,15 @@
-This section of the Source Modules wiki contains information regarding creating a Source Module. Please read through this section thoroughly to get a better understanding of the Source Modules system and how to create your own Source Module. 
+This section contains information on creating a Source Module. Please read through this section thoroughly to get a better understanding of the Source Modules system and how to create your own Source Module. 
 
 **Table of Contents**
 
-* [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
-* [File Structure](https://github.com/source-academy/modules/wiki/File-Structure)
-* [Creating A Module](https://github.com/source-academy/modules/wiki/Creating-A-New-Module)
-  * [Bundle]()
-  * [Tab]()
-  * [API Documentation](https://github.com/source-academy/modules/wiki/Source-Modules-API-Documentation)
-  * [Developer Documentation]()
-* [Pull Requests]()
+* [Getting Started](../Getting-Started)
+* [File Structure](../File-Structure)
+* [Creating a New Module](../Creating-a-New-Module)
+  * [Creating a Bundle](../Creating-a-Bundle)
+  * Creating a Tab (TODO)
+  * [Source Modules API Documentation](../Source-Modules-API-Documentation)
+  * Developer Documentation (TODO)
+* Pull Requests (TODO)
 
 ## Scripts
 
