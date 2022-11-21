@@ -16,10 +16,10 @@ Run `yarn install` to install all required node dependencies into the `node_modu
 **5. Install local copy of `frontend`**\
 To test modules, a custom version of the frontend is required. Follow the instructions [here](https://github.com/source-academy/frontend) to set this up.
 
-## Development with local versions of `js-slang`
-
-If you require a custom version of `js-slang` follow the instructions [here](https://github.com/source-academy/js-slang#using-your-js-slang-in-your-local-source-academy).
-
 Once your environment has been setup, refer to the following guides to begin creating your own module:
 * [Creating a Bundle](../Creating-a-Bundle)
 * Creating a Tab (TODO)
+
+## Development with local versions of `js-slang`
+
+If you require a custom version of `js-slang` follow the instructions [here](https://github.com/source-academy/js-slang#using-your-js-slang-in-your-local-source-academy).
