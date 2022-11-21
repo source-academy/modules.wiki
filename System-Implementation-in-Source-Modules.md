@@ -1,6 +1,38 @@
-This page contains developer information regarding the Source Modules in the Source Modules system.
+This page contains information regarding how the module system has been implemented in Source.
 
-## IIFE (Immediately Invoked Function Expression)
+# Transpilation
+Both bundles and tabs are transpiled from Typescript into a type of Immediately Invoked Function Expression or (IIFE). Read more about IIFEs [here](https://en.wikipedia.org/wiki/Immediately_invoked_function_expression).
+
+Using `rollup`, files for each tab and bundle are bundled together into a single file.
+
+For example, the two files:
+```ts
+// example/functions..ts
+export function func_a() {
+  return 0;
+}
+
+// example/index.ts
+export {
+  func_a,
+} from './functions.ts';
+```
+will be transpiled into a single file:
+```js
+// bundles/example.js
+(function() {
+  'use strict';
+  var exports = {};
+  exports.func_a = function() {
+    return 0;
+  }
+})
+```
+As an example, the bundle of the `pix_n_flix` module can be seen [here](https://github.com/source-academy/modules/blob/gh-pages/bundles/pix_n_flix.js).
+
+`js-slang` loads and evaluates the transpiled code at runtime.
+
+Currently, the code is transpiled to target ES5 Javascript.
 
 An IIFE, also known as a Self-Executing Anonymous Function, is a way to execute functions immediately, as soon as they are created. They are very useful because they do not pollute the global object, and they are a simple way to isolate variable declarations. A simple example of an IIFE is shown below.
 ```
@@ -22,6 +54,5 @@ The Source Modules system takes advantage of the benefits that come with the use
 
 This is somewhat similar to the CommonJS modules of NodeJS where JavaScript programs are wrapped in a function that takes in `exports`, `module`, `require`, `__filename` and `__dirname` as parameters as documented [here](https://nodejs.org/docs/latest/api/modules.html). 
 
-As an example, the bundle of the `pix_n_flix` module can be seen [here](https://github.com/source-academy/modules/blob/gh-pages/bundles/pix_n_flix.js). 
 
-Read more about IIFEs [here](https://en.wikipedia.org/wiki/Immediately_invoked_function_expression).
+
