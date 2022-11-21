@@ -1,19 +1,12 @@
+# The Source Academy Module System
 Welcome to the Source Modules wiki. This wiki serves to contain long-form informative content related to the Source Modules system and its modules. Refer to the sidebar for more information.
 
 Try out Source Academy [here](https://sourceacademy.org). 
 
-Check out the Source Modules generated API documentation [here](https://source-academy.github.io/modules/documentation).
-
-## Terminology
-
-These are the 3 main terms the project will be using to refer to the individual components of the Source Modules system. Please follow the set of definitions below to avoid any inconsistencies. 
-
-| **Term**   | **Description**                                                    |
-| ---------- | ------------------------------------------------------------------ |
-| **Module** | A set of **one** bundle and **zero or more** tabs. |
-| **Bundle** | The suite of functions that are provided by the module.            |
-| **Tab**    | A user interface used by the module.                               |
-
+The module system imitates ESM Javascript, allowing the use of `import` statements to import external code into source programs:
+```ts
+import { draw_connected } from 'curve';
+```
 ## List of Source Modules
 
 **Sample Modules**
@@ -37,3 +30,16 @@ These are the 3 main terms the project will be using to refer to the individual 
 | **Module** | **Tabs** | **Summary**                                                                           |
 | ---------- | -------- | ------------------------------------------------------------------------------------- |
 | `rpc`      | Rpc      | Allow a Source program to invoke a function that is defined in another address space. |
+
+For a full list of available source academy modules and their documentation, refer to [this](https://source-academy.github.io/modules/documentation) website.
+
+## Terminology
+
+These are the 3 main terms the project will be using to refer to the individual components of the Source Modules system. Please follow the set of definitions below to avoid any inconsistencies. 
+
+| **Term**   | **Description**                                                    |
+| ---------- | ------------------------------------------------------------------ |
+| **Module** | A set of **one** bundle and **zero or more** tabs. |
+| **Bundle** | The suite of functions that are provided by the module.            |
+| **Tab**    | A user interface used by the module.                               |
+
