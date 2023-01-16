@@ -11,7 +11,7 @@
   * [Repository Structure](https://github.com/source-academy/modules/wiki/Repository-Structure)
   * [Creating a New Module](https://github.com/source-academy/modules/wiki/Creating-a-New-Module)
     * [Creating a Bundle](https://github.com/source-academy/modules/wiki/Creating-a-Bundle)
-    * Creating a Tab (TODO)
+    * [Creating a Tab](https://github.com/source-academy/modules/wiki/Creating-a-Tab)
     * [Writing Documentation](https://github.com/source-academy/modules/wiki/Writing-Documentation)
     * Developer Documentation (TODO)
   * Pull Requests (TODO)
