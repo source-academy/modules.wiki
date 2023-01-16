@@ -12,7 +12,7 @@
   * [Creating a New Module](https://github.com/source-academy/modules/wiki/Creating-a-New-Module)
     * [Creating a Bundle](https://github.com/source-academy/modules/wiki/Creating-a-Bundle)
     * Creating a Tab (TODO)
-    * [Source Modules API Documentation](https://github.com/source-academy/modules/wiki/Source-Modules-API-Documentation)
+    * [Writing Documentation](https://github.com/source-academy/modules/wiki/Writing-Documentation)
     * Developer Documentation (TODO)
   * Pull Requests (TODO)
 * [**Source Modules**]()
