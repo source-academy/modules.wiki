@@ -1,6 +1,4 @@
-# Source Academy Module Documentation Build System
-
-Documentation for Source bundles are generated used by Source using the [`typedoc`](typedoc.org) tool. There are two types: HTML and JSON documentation.
+Documentation for Source bundles is generated used by Source using the [`typedoc`](typedoc.org) tool. There are two types: HTML and JSON documentation.
 
 By reading comments and type annotations, `typedoc` is able to generate both human readable documentation and documentation in the form of JSON.
 
