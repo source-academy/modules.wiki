@@ -114,6 +114,8 @@ export default {
 ```
 For more information refer to the documentation for tabs.
 
+`js-slang` guarantees that each module is only evaluated once per code evaluation, no matter how many import statements there are in a Source program.
+
 ## Where to access context?
 Consider the following situation:
 ```ts
@@ -181,3 +183,55 @@ if (context.moduleHelpers.rune) {
 }
 ```
 However, the order in which modules are evaluated is not guaranteed. In the above code, if the `curve` module was evaluated first, it would indicate that only the `curve` module was loaded since `rune`'s state object has yet to be initialized. Thus, use this feature with caution.
+
+## Initializing Context Outside the bundle
+
+Normally data flows from the bundle to the context object: i.e. the bundle contains the code that initializes the module's state object. However, it is also possible for the module's state object to be initialized before the bundle is loaded.
+
+For example, the `game` module's [room preview feature](https://github.com/source-academy/frontend/blob/master/src/features/game/scenes/roomPreview/RoomPreview.ts) utilizes a special evaluation context:
+```ts
+// within createContext()
+
+// Create an evaluation context
+this.context = createContext(Chapter.SOURCE_4, [], 'playground', Variant.DEFAULT);
+
+// Initialize the context for the game module
+this.context.moduleContexts.game = {
+  tabs: null,
+  state: {
+    scene: this,
+    preloadImageMap: this.preloadImageMap,
+    preloadSoundMap: this.preloadSoundMap,
+    preloadSpritesheetMap: this.preloadSpritesheetMap,
+    remotePath: (file: string) => toS3Path(file, true),
+    screenSize: screenSize,
+    createAward: (x: number, y: number, key: ItemId) => this.createAward(x, y, key)
+  }
+};
+
+// Pass the context to the runInContext function from js-slang
+```
+The `game` bundle is then able to use the data provided to it:
+```ts
+// game/functions.ts
+import { context } from 'js-slang/moduleHelpers';
+
+export default function gameFuncs() {
+  const {
+    scene,
+    preloadImageMap,
+    preloadSoundMap,
+    preloadSpritesheetMap,
+    remotePath,
+    screenSize,
+    createAward,
+  } = context.moduleHelpers.game.state || {
+    // ...defaultValues
+  };
+  // Here we know for sure that the game module's state object has been initialized
+  // but the check is still here just in case the module was not used in its intended way
+
+
+  // do other things...
+}
+```
