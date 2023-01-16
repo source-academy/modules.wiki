@@ -10,7 +10,7 @@ This section contains information on creating a Source Module. Please read throu
 * [Creating a New Module](../Creating-a-New-Module)
   * [Creating a Bundle](../Creating-a-Bundle)
   * Creating a Tab (TODO)
-  * [Source Modules API Documentation](../Source-Modules-API-Documentation)
+  * [Source Modules API Documentation](../Write-Documentation)
   * Developer Documentation (TODO)
 * Pull Requests (TODO)
 
@@ -24,11 +24,11 @@ yarn run <script>
 | **Script**      | **Description**                                                                                      |
 | --------------- | ---------------------------------------------------------------------------------------------------- |
 | `build`         | Transpile modules' files from `src` folder to `build` folder as well as generates API documentation. |
-| `build:docs`    | Generates the Source Modules' API documentation in `build/documentation`.                            |
+| `build:docs`    | Generates the Source Modules' API documentation.                                                     |
 | `build:modules` | Transpile modules' files from `src` folder to `build` folder.                                        |
+| `create`        | Run the module generator command-line app to create a new Source Module bundle or tab.               |
 | `lint`          | Check code for errors.                                                                               |
 | `lint:fix`      | Check and automatically fix code errors.                                                             |
-| `module`        | Run the module generator command-line app to create a new Source Module bundle or tab.               |
 | `test`          | Run all unit tests once.                                                                             |
 | `test:watch`    | Run all unit tests, watch files for changes and rerun tests related to changed files.                |
 
