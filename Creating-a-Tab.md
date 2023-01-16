@@ -1,16 +1,47 @@
 Module tabs enable a module to provide an interface to users. Tabs are written in JSX and are designed for the React based frontend.
 
 # The Tab Interface
-The Frontend expects each tab to provide an export default of an object conforming to the following interface:
+The Frontend expects each tab to provide a default export of an object conforming to the following interface:
 
 ```ts
 interface Tab {
   toSpawn: ((context: DebuggerContext) => boolean) | undefined;
   body: ((context: DebuggerContext) => JSX.Element;)
   label: string;
-  iconName?: string;
+  iconName: string;
 }
 ```
+Each tab should be contained within a folder with `index.tsx` as its entry point, otherwise the build system will not be able to transpile the tab. For example:
+
+```
+.
+└── src/
+    └── tabs/
+        └── Curve/
+            ├── index.tsx // Entry point
+            ├── components.tsx
+            └── ...
+```
+Here is an example of a tab object:
+```ts
+// Curve/index.tsx
+export default {
+  toSpawn(context: DebuggerContext) {
+    return context.context?.moduleHelpers.curve.state.drawnCurves.length > 0;
+  },
+  body(context: DebuggerContext) {
+    const { context: { modules: { contexts: { curve: { drawnCurves } } } } } = context;
+   /*
+    * Implementation hidden...
+    */
+    return <MultiItemDisplay elements={canvases} />;
+  },
+  label: 'Curves Tab',
+  iconName: 'media',
+};
+```
+
+Here are explanations for each member of the tab interface:
 
 ## `toSpawn`
 If not provided, when it's corresponding bundle is loaded, the tab will also be loaded.
@@ -33,3 +64,7 @@ Similarly, the debugger context is available here, which allows you to access mo
 A string containing the text for the tooltip to display when the user hovers over the tab's icon.
 
 ## `iconName`
+The name of the BlueprintJS icon to use for the tab icon. You can refer to the list of icon names [here](https://blueprintjs.com/docs/#icons)
+
+# Working with Module Contexts
+A module's tabs are always loaded after its bundle, and only if its bundle was imported by the Source program. This means that it is safe to assume that a module's context object has been initialized (if there is code in the bundle that does so)
