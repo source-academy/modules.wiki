@@ -87,7 +87,7 @@ export { r_of, g_of, b_of } from './functions';
 // Source Program
 import { b_of, make_point } from 'curve'; // will result in b_of being defined but make_point will be undefined
 ```
-Currently Source does not support namespace or default imports, so the `make_point` function will not be able to imported into Source programs.
+Currently Source does not support namespace or default imports, so the `make_point` function will not be able to be imported into Source programs.
 
 # Module Contexts
 Some times, a bundle needs to be able to maintain some state information, or send information to a tab. Module Contexts form the solution to this problem.
