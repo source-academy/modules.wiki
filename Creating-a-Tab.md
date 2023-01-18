@@ -97,7 +97,7 @@ export { foo } from './functions';
 export const foo () => 'do nothing';
 ```
 
-If you import from `repeat/index.ts` either by specifying `import { foo } from '../../bundles/repeat';` or `import { foo } from '../../bundles/repeat/index', because `repeat/index.ts` imports the context object, the build process will mark the context as external and assume that the frontend will provide it directly to the tab (which is not the case, the context is passed via `toSpawn` or `body`). Since the frontend does not provide the context directly, the import will fail, thus resulting in the error.
+If you import from `repeat/index.ts` either by specifying `import { foo } from '../../bundles/repeat';` or `import { foo } from '../../bundles/repeat/index'`, because `repeat/index.ts` imports the context object, the build process will mark the context as external and assume that the frontend will provide it directly to the tab (which is not the case, the context is passed via `toSpawn` or `body`). Since the frontend does not provide the context directly, the import will fail, thus resulting in the error.
 
 To get around this, you can import the function directly from a file whose dependencies do not include the context import:
 ```ts
