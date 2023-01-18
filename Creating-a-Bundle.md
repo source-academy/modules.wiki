@@ -58,6 +58,9 @@ export { make_point } from './functions';
 Only `make_point` is exported at the bundle's entry point however, so users will not be able to see `createDrawFunction`, identical to how ES modules behave.
 
 ## An aside about default exports
+
+_NOTE: This section is only applicable if you are still using the Rollup + Babel build system for modules. If you are using the ESBuild system default exports are **entirely** unsupported._
+
 ```ts
 // curve/index.ts
 export { make_point } from './functions'
