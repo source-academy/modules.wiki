@@ -68,3 +68,49 @@ The name of the BlueprintJS icon to use for the tab icon. You can refer to the l
 
 # Working with Module Contexts
 A module's tabs are always loaded after its bundle, and only if its bundle was imported by the Source program. This means that it is safe to assume that a module's context object has been initialized (if there is code in the bundle that does so)
+
+## `Unknown import: js-slang/moduleHelpers`
+Sometimes, it makes sense to import functions from a bundle to use with a tab.
+```ts
+// Repeat/index.tsx
+import { foo } from '../../bundles/repeat';
+
+export default {
+  body: () => {
+    foo(); // From bundle!
+    // implementation...
+  },
+}
+```
+Both the bundle and tab build with no issue, but you may find that when attempting to spawn the tab, you receive the following error:
+![image](https://user-images.githubusercontent.com/9127758/213175992-cff46b0d-30c0-4018-886f-f001be1977ea.png)
+
+This is likely because you are importing something from the bundle that uses the context object. For example:
+```ts
+// repeat/index.ts
+import { context } from 'js-slang/moduleHelpers';
+
+export const bar = () => console.log(context);
+export { foo } from './functions';
+
+// repeat/functions.ts
+export const foo () => 'do nothing';
+```
+
+If you import from `repeat/index.ts` either by specifying `import { foo } from '../../bundles/repeat';` or `import { foo } from '../../bundles/repeat/index', because `repeat/index.ts` imports the context object, the build process will mark the context as external and assume that the frontend will provide it directly to the tab (which is not the case, the context is passed via `toSpawn` or `body`). Since the frontend does not provide the context directly, the import will fail, thus resulting in the error.
+
+To get around this, you can import the function directly from a file whose dependencies do not include the context import:
+```ts
+// import straight from functions.ts, which does not rely on the context
+import { foo } from '../../bundles/repeat/functions';
+
+export default {
+  body: () => {
+    foo(); // From bundle!
+    // implementation...
+  },
+}
+```
+This way, when the tab is transpiled, the context import is never triggered.
+
+Functions that need the context should not be imported by tabs. If you need that functionality you probably should be using the module context directly.
