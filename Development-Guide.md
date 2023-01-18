@@ -7,7 +7,7 @@ This section contains information on creating a Source Module. Please read throu
 
 * [Getting Started](../Getting-Started)
 * [File Structure](../File-Structure)
-* Creating a New Module
+* [Creating a New Module](../Creating-a-New-Module)
   * [Creating a Bundle](../Creating-a-Bundle)
   * [Creating a Tab](../Creating-a-tab)
   * [Source Modules API Documentation](../Write-Documentation)
