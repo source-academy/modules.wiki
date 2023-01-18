@@ -31,7 +31,7 @@ src
 ```
 
 Within the `index.ts` entry point at the root directory of the Source Module Bundle, the following sample should be generated.
-```
+```ts
 // Un-comment the next line if your bundle requires the use of variables
 // declared in cadet-frontend or js-slang.
 // import __Params from '../../typings/__Params';
@@ -73,7 +73,7 @@ yarn start
 ```
 
 Navigate to the Source Academy playground in your local instance of Source Academy and run the following Source program. Check that the result of the evaluation as shown in the Source Academy REPL is `2` and that the evaluation does not result in any errors.  
-```
+```ts
 import { sample_function } from "drawing"; 
 
 sample_function(1);
@@ -108,7 +108,7 @@ src
 ```
 
 Within the index.tsx entry point at the root directory of the Source Module Tab, the following sample should be generated.
-```
+```ts
 import React from 'react';
 
 /**
@@ -191,7 +191,7 @@ yarn run serve
 Remember to also empty cache and hard reload your local instance of Source Academy frontend on your browser. 
 
 Navigate to the Source Academy playground in your local instance of Source Academy and run the following Source program. Check that the result of the evaluation as shown in the Source Academy REPL is `"test"` and that the evaluation does not result in any errors.  
-```
+```ts
 import { sample_function } from "drawing"; 
 
 sample_function(1);
