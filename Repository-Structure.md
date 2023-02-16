@@ -14,9 +14,9 @@ This page serves to contain up-to-date information on this repository's file str
 │   │   ├── prebuild       # Scripts for linting and type checking
 │   │   └── templates      # Interactive scripts for module and tab creation
 │   ├── jest.setup.ts      # Setup code for jest testing
-│   ├── jest.config.js.    # Configuration for script testing
-│   ├── .eslintrc.cjs.     # ESLint configuration for scripts
-│   └── tsconfig.json.     # Typescript configuration for scripts
+│   ├── jest.config.js     # Configuration for script testing
+│   ├── .eslintrc.cjs      # ESLint configuration for scripts
+│   └── tsconfig.json      # Typescript configuration for scripts
 ├── src                    # Source code for Source modules/
 │   ├── bundles            # Module bundle's files
 │   ├── tabs               # Module tab's files
