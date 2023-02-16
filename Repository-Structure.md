@@ -7,7 +7,7 @@ This page serves to contain up-to-date information on this repository's file str
 ├── .husky                 # Husky related files for managing git hooks
 ├── .vscode                # Configuration files for VSCode users
 ├── build                  # Automatically generated files after transpilation of src directory
-├── scripts                # Contains the API documentation generator and module command line app/
+├── scripts                # Scripts for creating and building modules
 │   ├── bin                # Executable versions of the build scripts
 │   ├── src                # Source files for build scripts/
 │   │   ├── build          # Scripts related to building bundles, tabs and documentation
