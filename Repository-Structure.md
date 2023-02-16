@@ -3,28 +3,33 @@ This page serves to contain up-to-date information on this repository's file str
 ### Current File Structure
 ```
 .
-├── .github                 # Github related files (Pull request & issue templates and workflows)
-├── .husky                  # Husky related files for managing git hooks
-├── build                   # Automatically generated files after transpilation of src directory
-├── lib (deprecated)        # Old module bundle files (DEPRECATED)
-├── scripts                 # Contains the API documentation generator and module command line app
-     ├── docs               # Source API documentation generator files
-     ├── templates          # Source Modules system command line application files
-├── src                     # Source code for Source modules
-     ├── bundles            # Module bundle's files
-     ├── tabs               # Module tab's files
-     ├── typings            # Types for the Source Modules system global variables (eg. __params)
-├── .eslintrc.js            # ESLint code linter settings
-├── .gitignore              # Contains files to be ignored by Git version control system
-├── .prettierrc.json        # Prettier code formatter settings
+├── .github                # Github related files (Pull request & issue templates and workflows)
+├── .husky                 # Husky related files for managing git hooks
+├── .vscode                # Configuration files for VSCode users
+├── build                  # Automatically generated files after transpilation of src directory
+├── scripts                # Contains the API documentation generator and module command line app/
+│   ├── bin                # Executable versions of the build scripts
+│   ├── src                # Source files for build scripts/
+│   │   ├── build          # Scripts related to building bundles, tabs and documentation
+│   │   ├── prebuild       # Scripts for linting and type checking
+│   │   └── templates      # Interactive scripts for module and tab creation
+│   ├── jest.setup.ts      # Setup code for jest testing
+│   ├── jest.config.js.    # Configuration for script testing
+│   ├── .eslintrc.cjs.     # ESLint configuration for scripts
+│   └── tsconfig.json.     # Typescript configuration for scripts
+├── src                    # Source code for Source modules/
+│   ├── bundles            # Module bundle's files
+│   ├── tabs               # Module tab's files
+│   ├── typings            # Types for the Source Modules system
+│   ├── .eslintrc.cjs      # ESLint configuration for modules
+│   ├── jest.config.js     # Jest configuration for testing modules
+│   └── tsconfig.json      # Typescript configuration for modules
+├── .gitignore             # Contains files to be ignored by Git version control system
 ├── LICENSE
 ├── README.md
-├── babel.config.js         # Babel transpiler settings
-├── modules.json            # Contains metadata regarding Source modules
-├── package.json            # Project settings
-├── rollup.config.js        # Rollup code bundler settings
-├── tsconfig.json           # TypeScript configuration settings
-└── yarn.lock               # Data related to project dependencies
+├── modules.json           # Contains metadata regarding Source modules
+├── package.json           # Project settings
+└── yarn.lock              # Data related to project dependencies
 ```
 
 The root directory contains a few main folders and files elaborated on in the table below:
