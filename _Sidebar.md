@@ -3,7 +3,6 @@
 * [**Home**](https://github.com/source-academy/modules/wiki)
 * [**Overview**](https://github.com/source-academy/modules/wiki/Overview)
 * [**System Implementation**](https://github.com/source-academy/modules/wiki/System-Implementation)
-  * [Source Modules](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Modules)
   * [Source Implementation](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Implementations)
   * [Source Academy Frontend](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
 * [**Development Guide**](https://github.com/source-academy/modules/wiki/Development-Guide)
