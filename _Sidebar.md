@@ -7,6 +7,7 @@
   * [Source Academy Frontend](https://github.com/source-academy/modules/wiki/System-Implementation-in-Source-Academy-Frontend)
 * [**Development Guide**](https://github.com/source-academy/modules/wiki/Development-Guide)
   * [Getting Started](https://github.com/source-academy/modules/wiki/Getting-Started)
+    * [Build Scripts](https://github.com/source-academy/modules/wiki/Build-Scripts)
   * [Repository Structure](https://github.com/source-academy/modules/wiki/Repository-Structure)
   * [Creating a New Module](https://github.com/source-academy/modules/wiki/Creating-a-New-Module)
     * [Creating a Bundle](https://github.com/source-academy/modules/wiki/Creating-a-Bundle)
