@@ -69,7 +69,7 @@ The name of the BlueprintJS icon to use for the tab icon. You can refer to the l
 # Working with Module Contexts
 A module's tabs are always loaded after its bundle, and only if its bundle was imported by the Source program. This means that it is safe to assume that a module's context object has been initialized (if there is code in the bundle that does so)
 
-## `Unknown import: js-slang/moduleHelpers`
+## `Unknown import: js-slang/moduleContext`
 Sometimes, it makes sense to import functions from a bundle to use with a tab.
 ```ts
 // Repeat/index.tsx
@@ -88,7 +88,7 @@ Both the bundle and tab build with no issue, but you may find that when attempti
 This is likely because you are importing something from the bundle that uses the context object. For example:
 ```ts
 // repeat/index.ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 
 export const bar = () => console.log(context);
 export { foo } from './functions';
