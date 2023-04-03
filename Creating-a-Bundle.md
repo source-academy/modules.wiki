@@ -55,7 +55,7 @@ Note that `curve/functions.ts` exports both `createDrawFunction` and `make_point
 // curve/index.ts
 export { make_point } from './functions';
 ```
-Only `make_point` is exported at the bundle's entry point however, so users will not be able to see `createDrawFunction`, identical to how ES modules behave.
+Only `make_point` is exported at the bundle's entry point however `createDrawFunction` is not, so users will not be able to access it, identical to how ES modules behave.
 
 ## An aside about default exports
 
