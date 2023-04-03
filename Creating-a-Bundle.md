@@ -95,13 +95,13 @@ Some times, a bundle needs to be able to maintain some state information, or sen
 Every time `js-slang` evaluates Source code, it creates an evaluation context. Bundles can access this context by using this import:
 ```ts
 // curve/functions.ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 const drawnCurves = [];
-context.moduleHelpers.curve.state = {
+context.moduleContexts.curve.state = {
   drawnCurves,
 }
 ```
-`context.moduleHelpers` will not be null here, and is of the type `Record<string, { tabs: any[], state: any }>`. To access a module's context, simply index the `moduleHelpers` object using the bundle's name.
+`context.moduleContexts` will not be null here, and is of the type `Record<string, { tabs: any[], state: any }>`. To access a module's context, simply index the `moduleContexts` object using the bundle's name.
 
 The `state` object can be of any type - it is up to the developer to decide what needs to be stored as state.
 
@@ -123,27 +123,27 @@ For more information refer to the documentation for tabs.
 Consider the following situation:
 ```ts
 // curve/functions_0.ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 const drawnCurves = [];
-context.moduleHelpers.curve.state = {
+context.moduleContexts.curve.state = {
   drawnCurves,
 }
 
 export const draw_connected = (...) => {...}
 
 // curve/functions_1.ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 const drawnCurves = [];
-context.moduleHelpers.curve.state = {
+context.moduleContexts.curve.state = {
   drawnCurves,
 }
 export const draw_3d_connected = (...) => {...}
 
 // curve/functions_2.ts
 import { draw_connected } from './functions_0.ts';
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 const drawnCurves = [];
-context.moduleHelpers.curve.state = {
+context.moduleContexts.curve.state = {
   drawnCurves,
 }
 
@@ -160,11 +160,11 @@ Code that does not imports code from other files will be evaluated first, in thi
 
 To remedy this, either only import the context once in your bundle (recommended), and then have it exported for the rest of the bundle's code to use, or add checks:
 ```ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 
 let drawnCurves = [];
 if (context.moduleHelpers.curve.state) {
-  drawnCurves = context.moduleHelpers.curve.state.drawnCurves;
+  drawnCurves = context.moduleContexts.curve.state.drawnCurves;
 } else {
   context.moduleHelpers.curve.state = {
     drawnCurves,
@@ -176,10 +176,10 @@ Importing the context only in `index.ts` (which is guaranteed to be evaluated la
 ## Accessing Other Modules
 It is possible for one bundle to access the context of another:
 ```ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/context';
 
 // If the rune module was also loaded, this object *may* not be null
-if (context.moduleHelpers.rune) {
+if (context.moduleContexts.rune) {
   console.log('Both the rune and curve modules were loaded!')
 } else {
   console.log('Only the curve module was loaded')
@@ -217,7 +217,7 @@ this.context.moduleContexts.game = {
 The `game` bundle is then able to use the data provided to it:
 ```ts
 // game/functions.ts
-import { context } from 'js-slang/moduleHelpers';
+import context from 'js-slang/moduleContexts';
 
 export default function gameFuncs() {
   const {
@@ -228,7 +228,7 @@ export default function gameFuncs() {
     remotePath,
     screenSize,
     createAward,
-  } = context.moduleHelpers.game.state || {
+  } = context.moduleContexts.game.state || {
     // ...defaultValues
   };
   // Here we know for sure that the game module's state object has been initialized
