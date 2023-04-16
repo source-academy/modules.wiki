@@ -2,7 +2,7 @@ This page contains a guide for Source Module authors to create their very own So
 
 # Contents
 - [Introduction](#Introduction)
-- [Module Contexts](#ModuleContexts)
+- [Module Contexts](#module-contexts)
 
 # Introduction
 
