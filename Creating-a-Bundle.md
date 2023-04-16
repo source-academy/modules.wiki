@@ -1,5 +1,9 @@
 This page contains a guide for Source Module authors to create their very own Source Module Bundle as well as details and explanations on the structure of a Source Module Bundle.
 
+# Contents
+- [Introduction](#Introduction)
+- [Module Contexts](#Module Contexts)
+
 # Introduction
 
 Similar to regular Javascript modules, Source allows developers to export functions and constants to users for importing into their programs.
