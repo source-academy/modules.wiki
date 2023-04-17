@@ -16,6 +16,7 @@
     * Developer Documentation (TODO)
 * [**Build System**]()
   * [Bundles and Tabs](https://github.com/source-academy/modules/wiki/Build-System:-Bundles-and-Tabs)
+  * [Documentation](https://github.com/source-academy/modules/wiki/Build-System:-Documentation)
 * **Source Modules**
   * [`copy_gc` & `mark_sweep`](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-Developer-Documentation)
     * [User Guide](https://github.com/source-academy/modules/wiki/%5Bcopy_gc-&-mark_sweep%5D-User-Guide)
