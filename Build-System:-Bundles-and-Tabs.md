@@ -58,8 +58,6 @@ Tell `esbuild` to bundle the code into a single file.
 Because the frontend is built using React, it is unnecessary to bundle React with the code for tabs. Similarly, `js-slang/context` is an import provided by `js-slang` at runtime, so it is not bundled with the code for bundles.\
 If you have any dependencies that are provided at runtime, use this option to externalize it.
 
-Bundles are compiled with `external: ['js-slang*']`, while tabs use `external: ['react', 'react-dom', 'react/jsx-runtime', 'js-slang']`.
-
 ### `format: 'iife'`
 Tell `esbuild` to output the code as an [IIFE](https://developer.mozilla.org/en-US/docs/Glossary/IIFE).
 
