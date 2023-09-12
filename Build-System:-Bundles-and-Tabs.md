@@ -127,4 +127,20 @@ require => () => {
 }()['default']
 ```
 
-When bundles and tabs are loaded, the IIFE is called with a function that simulates the `require()` function in CommonJS to provide the dependencies marked as external (that have to be provided at runtime).
+When bundles and tabs are loaded, the IIFE is called with a function that simulates the `require()` function in CommonJS to provide the dependencies marked as external (that have to be provided at runtime). External dependencies are not bundled with the tab or bundle code.
+
+For bundles, the only packages provided at runtime (by js-slang) are:
+- `js-slang/index`
+- `js-slang/dist/types`
+- `js-slang/dist/stdlib`
+
+For tabs, the packages provided at runtime (by the frontend are):
+- `js-slang`
+- `js-slang/dist`
+- `react` and `react/jsx-runtime` (Both are needed to maintain compatibility across JSX transforms)
+- `react-dom`
+- `react-ace`
+- `@blueprintjs/core`
+- `@blueprintjs/icons`
+- `@blueprintjs/popover2`
+
