@@ -50,7 +50,7 @@ Otherwise, the tab will be spawned depending on the return value of the function
 
 ```ts
 // Will spawn the Curve tab if there are any drawn curves
-const toSpawn = (context) => context.context.moduleHelpers.curve.state.drawnCurves.length > 0
+const toSpawn = (context) => context.context.moduleContexts.curve.state.drawnCurves.length > 0
 ```
 
 ## `body`
@@ -69,7 +69,7 @@ The name of the BlueprintJS icon to use for the tab icon. You can refer to the l
 # Working with Module Contexts
 A module's tabs are always loaded after its bundle, and only if its bundle was imported by the Source program. This means that it is safe to assume that a module's context object has been initialized (if there is code in the bundle that does so)
 
-## `Unknown import: js-slang/moduleContext`
+## Build Error: `'Do not import js-slang/context directly or indirectly in tab code'`
 Sometimes, it makes sense to import functions from a bundle to use with a tab.
 ```ts
 // Repeat/index.tsx
@@ -82,8 +82,8 @@ export default {
   },
 }
 ```
-Both the bundle and tab build with no issue, but you may find that when attempting to spawn the tab, you receive the following error:
-![image](https://user-images.githubusercontent.com/9127758/213175992-cff46b0d-30c0-4018-886f-f001be1977ea.png)
+However, when you build this code, the build system throws an error that looks like this:
+![image](https://github.com/source-academy/modules/assets/9127758/95a58c1a-6d50-47ac-ae0d-154d845d849a)
 
 This is likely because you are importing something from the bundle that uses the context object. For example:
 ```ts
@@ -113,4 +113,4 @@ export default {
 ```
 This way, when the tab is transpiled, the context import is never triggered.
 
-Functions that need the context should not be imported by tabs. If you need that functionality you probably should be using the module context directly.
+Functions that need the context should not be imported by tabs. If you need that functionality you probably should be using the module context directly from the `body()` function.
