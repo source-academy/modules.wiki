@@ -64,15 +64,12 @@ In this example, we'll be adding some objects to our room to make it our own.
 ```js
 import { 
     add,
-    create_config,
     create_image, 
     get_screen_height,
     get_screen_width, 
     load_image,
     prepend_remote_url,
-    set_display_size,
-    set_origin,
-    set_scale
+    set_display_size
 } from 'game';
 
 function preload() {
