@@ -1,7 +1,5 @@
 # Game Module
 
-**Important Note:** There is a known issue with optional arguments for module functions. While the issue is being resolved, please include all the optional function arguments for game module function applications. The example programs in this guide include all optional arguments.
-
 ## Documentation
 
 Check out the module's [documentation](https://source-academy.github.io/modules/documentation/modules/game.html) for more information on specifications of exposed functions.
@@ -193,7 +191,7 @@ function create() {
     // Create background 
     const image = create_image(center_x, center_y, "galaxy");
     const image_resized = set_display_size(image, width, height);
-    set_interactive(image_resized, create_config(null));
+    set_interactive(image_resized);
     
     // Create animations
     const fireworks_anim_config = create_anim_config(
@@ -222,9 +220,7 @@ function create() {
             'Power1',
             (tw, tar) => { // tween onEnd callback
                 destroy_obj(fireworks);
-            },
-            false, 0, 0, (tw, tar) => "ignore"
-        );
+            });
         add_tween(fireworks, fireworks_tween_config);
         add(fireworks);
         play_anim_on_image(fireworks, 'fireworks-explode');
