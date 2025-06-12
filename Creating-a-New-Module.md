@@ -10,7 +10,7 @@ Ensure that your Source Modules code repository has alredy been set up properly.
 
 To create a new module, run the `module` script in your favourite shell's command line interface at the root directory of the Source Modules code repository. Answer the questions that follow accordingly. 
 ```
-yarn run create
+yarn run template
 > What would you like to create? (module/tab)
 module
 > What is the name of your new module? (eg. binary_tree)
