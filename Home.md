@@ -22,28 +22,6 @@ These are the 3 main terms the project will be using to refer to the individual 
 
 ## List of Source Modules
 
-**Sample Modules**
-
-| **Module**    | **Tabs** | **Summary**                                                                       |
-| ------------- | -------- | --------------------------------------------------------------------------------- |
-| `repeat`      | Repeat   | The repeat module allows Source programs to repeat function applications.         |
-
-**Active Modules**
-
-| **Module**   | **Tabs**  | **Summary**                                                                       |
-| ------------ | --------- | --------------------------------------------------------------------------------- |
-| `binary_tree` | none     | The binary_tree module provide functions for creating and modifying binary trees. |
-| `curves`     | Curves    | Provides functions for drawing curves.                                            |
-| `pix_n_flix` | Pixnflix  | Allow Source programs to process still images and videos.                         |
-| `copy_gc`    | CopyGc    | Visualise Source implementation of stop and copy garbage collection.              |
-| `mark_sweep` | MarkSweep | Visualise Source implementation of mark and sweep garbage collection.             |
-
-**Inactive Modules**
-
-| **Module** | **Tabs** | **Summary**                                                                           |
-| ---------- | -------- | ------------------------------------------------------------------------------------- |
-| `rpc`      | Rpc      | Allow a Source program to invoke a function that is defined in another address space. |
-
 For a full list of available source academy modules and their documentation, refer to [this](https://source-academy.github.io/modules/documentation) website.
 
 
