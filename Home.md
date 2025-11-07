@@ -1,3 +1,5 @@
+Do note that this wiki is no longer up to date. The most up to date documentation can be found [here](https://sourceacademy.github.io/modules/devdocs)
+
 # The Source Academy Module System
 Welcome to the Source Modules wiki. This wiki serves to contain long-form informative content related to the Source Modules system and its modules. Refer to the sidebar for more information.
 
